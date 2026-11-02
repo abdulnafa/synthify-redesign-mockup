@@ -1,0 +1,40 @@
+# Chat Memory
+
+> Keep this file concise. Save durable, important information from the conversation—not a full transcript. Never store passwords, API keys, private tokens, or login credentials.
+
+## Project identity
+
+- Project name: Synthify HR redesign and potential recruitment application system
+- Client: Synthify HR; individual contact name not recorded
+- Started: Earlier than 2026-09-22; exact date not recorded
+
+## Important decisions and confirmed requirements
+
+### Earlier conversation, captured 2026-09-22
+
+- The user wants a professional, animated Synthify mockup shown live on GitHub before approved WordPress implementation.
+- Client homepage feedback led to viewport fit, removal of a bottom contact strip, revised GCC talent/leadership copy, Hire Talent as hero CTA, revised navigation, and Book a consultation retained as top CTA.
+- Client asked about Zoho-like CV upload, automatic field extraction, saving/retrieving candidate data, and finding relevant applicants. These were discussed, not approved or implemented.
+- The user is cost-sensitive and explored Hostinger and Google-based storage. Basic collection/export and parsing/ranking should be described as separate phases.
+
+### 2026-09-22
+
+- The user asked if Synthify applications and CVs could be stored with Google for easy export. Recommended a branded website form feeding Google Sheets and private Drive through a secure backend; native Google Forms file upload requires applicant Google sign-in.
+- The user supplied project-memory templates and required root rules.md, project_context.md, and chat.md, accurate statuses, privacy, and validation.
+
+### 2026-11-02
+
+- The user supplied four specific executive portraits and a screenshot of the current Synthify homepage. They want those four recognizable faces clearly shown in a professional homepage hero and asked for the result to be published live.
+- Local desktop/mobile banner variants now use those four portraits; small-screen headline and face cropping were fixed. Visual/browser checks passed locally. Live GitHub Pages publication was still pending at this entry.
+
+## Open questions / assumptions
+
+- Await choice between Google Sheets/Drive, existing Zoho Recruit, or a dedicated recruitment backend.
+- Confirm if CV parsing and relevance ranking are needed in phase one.
+- Confirm expected volume, file formats, retention, account ownership, hosting/data-location requirements, and budget before implementation.
+
+## Communication preferences
+
+- Use concise Roman Urdu for client-facing messages unless asked otherwise.
+- Put the entire client draft in one plain-text copy box with readable WhatsApp line spacing.
+- Keep internal development details out of client messages.

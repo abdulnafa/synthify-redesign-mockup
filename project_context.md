@@ -1,0 +1,81 @@
+# Project Context
+
+> This is the project's working source of truth. Update it after every meaningful requirement, decision, client message, implementation change, test result, or status change. Never store credentials or secrets.
+
+## Overview
+
+| Item | Details |
+| --- | --- |
+| Project | Synthify HR website redesign mockup |
+| Client | Synthify HR; individual contact name not recorded |
+| Goal | A professional recruitment website for client review, then an approved WordPress and application workflow. |
+| Tech stack | Current mockup: React 19, Vite 7, HashRouter, GitHub Pages. Future backend/database/storage not selected. |
+| Repository / environment | D:\Programming languages\Umar Linkedin\Synthify\codex; https://github.com/abdulnafa/synthify-redesign-mockup; https://abdulnafa.github.io/synthify-redesign-mockup/ |
+
+## Requirements
+
+### Confirmed
+
+- [x] Build a professional animated multi-page Synthify HR mockup, show it live for client review, then move the approved result to WordPress.
+- [x] Homepage decisions: revised GCC talent/leadership copy; Hire Talent hero CTA; About, Services, Industries, Jobs, Insights, Contact navigation; Book a consultation remains the top CTA.
+- [x] Homepage should fit the screen; remove the unwanted bottom Dubai/phone/website-address strip.
+- [x] Client-facing drafts should be concise Roman Urdu in one plain-text copy box with WhatsApp-friendly line spacing.
+- [x] Maintain root rules.md, project_context.md, and chat.md as durable project memory.
+- [x] 2026-11-02: Replace the homepage hero's four generic people with the four supplied client portraits, keeping all faces clear and the banner professional; publish the result live.
+
+### Assumptions awaiting confirmation
+
+- [ ] Client is considering Google Sheets plus private Drive for CV intake, but has not selected it over existing Zoho Recruit or a dedicated backend.
+- [ ] Zoho-like resume parsing, editable autofill, candidate retrieval, and relevance ranking were discussed; implementation scope is not approved.
+- [ ] Application volume, retention, account ownership, data-residency requirements, and budget need confirmation before a production design.
+
+## Work status
+
+### In progress
+
+- [ ] 2026-11-02: Four-person desktop/mobile hero and responsive fixes are locally complete and tested; GitHub Pages publishing and live verification remain pending.
+
+### Pending / next
+
+- [ ] Gather final client design feedback and choose the recruitment data destination.
+- [ ] If approved, specify form fields, PDF/DOC/DOCX handling, export, security, and whether parsing/ranking belongs in phase one.
+- [ ] Implement and verify the selected backend/form flow before claiming applications are stored.
+
+### Blocked / waiting on client
+
+- [ ] Waiting for client approval of a Google, Zoho, or dedicated-database workflow; no account access has been requested or stored.
+
+### Completed
+
+- [x] 2026-09-22: Created root memory files from the supplied templates and captured durable project context. Documentation-only change; app behavior unchanged.
+- [x] Existing client-review mockup is live on GitHub Pages. No deployment was made during memory setup.
+
+## Client communication log
+
+| Date | Type | Summary | Status |
+| --- | --- | --- | --- |
+| Earlier; logged 2026-09-22 | Design feedback | More professional animations, viewport fit, updated nav and hero; top CTA remains Book a consultation. | Answered in mockup; final approval pending |
+| Earlier; logged 2026-09-22 | Recruitment query | Asked about Zoho-like upload, parsing, saving/retrieval, matching, and monthly cost. | Answered conceptually; decision waiting |
+| Earlier; logged 2026-09-22 | Hosting query | Asked whether Hostinger could reduce running cost. | Answered conceptually; provider not selected |
+| 2026-09-22 | Google Forms/Drive query | Asked about storing applications with Google for export; branded form to Sheets/private Drive recommended. | Answered; client decision waiting |
+| 2026-09-22 | Project-memory instruction | Requested template-based root memory files, status tracking, privacy, and validation. | Completed after validation |
+| 2026-11-02 | Hero image change | Supplied four portraits and a screenshot; requested the homepage banner show those faces clearly and professionally, then asked to make it live. | In progress |
+
+## Key technical notes
+
+- The current React/Vite mockup is statically deployed to GitHub Pages; it cannot run a private parser/API or protect server credentials.
+- JobsPage uses static jobs from src/data/siteData.js. JobDetailPage opens ApplicationModal without a submission handler.
+- ApplicationModal and CareersPage currently accept PDF only (2 MB UI limit), show preview success, and do not transmit or persist applications. DOC/DOCX support is not implemented.
+- For basic Google intake, a secure server integration could save fields to Sheets and CVs to private Drive, storing the file reference beside the row. That is not the same as sending custom-form responses into Google Forms.
+- Sheets/Drive support collection and export, not automatic CV parsing or relevance ranking without extra processing. Earlier cost figures were illustrative, not approved budgets or guaranteed prices.
+- CVs are personal data: keep storage private and never place keys or credentials in frontend code, GitHub Pages, or project Markdown.
+- Homepage hero uses separate generated desktop and mobile photographs based on the four client-supplied portraits: `public/assets/generated/premium-hero-leadership.jpg` and `premium-hero-leadership-mobile.jpg`. A responsive `<picture>` chooses the mobile version at 720px and below. Mobile headline sizing, photo-strip height, and hero minimum height were adjusted to avoid clipping and keep the faces in view.
+
+## Latest validation
+
+- [x] 2026-09-22: Confirmed the actual repo path and absence of all three memory files before creation; read supplied templates in rules/context/chat order.
+- [x] 2026-09-22: Read created root files in required order; audited README, deployment, package, and targeted form source. Confirmed forms are frontend-only.
+- [x] 2026-09-22: Verified all three files exist and are non-empty; rules.md matches the supplied template; required context/chat sections are present; no starter placeholders remain. Git status shows only these three new Markdown files. No application code changed, so no build or browser test was needed.
+- [x] 2026-11-02: `npm.cmd run lint`, `npm.cmd run build`, and `git diff --check` passed after the hero changes.
+- [x] 2026-11-02: Reusable Chrome DevTools responsive check in `testing/hero-responsive-check.mjs` passed at 1600×900, 720×900, 390×844, and 320×740; correct image selection, no horizontal/title clipping, image loading, and Hire Talent / Find your next role destinations passed. Screenshots visually confirmed all four faces visible at desktop and mobile widths. Browser plugin was unavailable, so local Chrome DevTools was used.
+- [ ] 2026-11-02: Live GitHub Pages still serves the previous banner; verify new assets and rendered page only after deployment succeeds.

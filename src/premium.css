@@ -339,6 +339,12 @@ main > * {
   object-position: center;
 }
 
+.premium-hero__media picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
 .premium-hero__grid {
   position: relative;
   z-index: 2;
@@ -1965,17 +1971,17 @@ main > * {
 
   .premium-hero {
     height: 100svh;
-    min-height: 820px;
+    min-height: 740px;
   }
 
   .premium-hero__media {
     top: auto;
     bottom: 0;
-    height: 150px;
+    height: clamp(210px, 32vw, 300px);
   }
 
   .premium-hero__media img {
-    object-position: 66% center;
+    object-position: center top;
   }
 
   .premium-hero__grid {
@@ -1990,7 +1996,7 @@ main > * {
 
   .premium-hero__title {
     margin-top: 20px;
-    font-size: clamp(2.9rem, 14.2vw, 3.8rem);
+    font-size: clamp(2rem, 9.8vw, 3.8rem);
     line-height: 0.89;
   }
 
@@ -2280,7 +2286,7 @@ main > * {
 
 @media (max-width: 460px) {
   .premium-hero__title {
-    font-size: clamp(2.95rem, 14.4vw, 3.8rem);
+    font-size: clamp(2rem, 9.8vw, 3.8rem);
   }
 
   .premium-hero__media {

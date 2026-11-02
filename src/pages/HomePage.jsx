@@ -88,11 +88,17 @@ function HomePage() {
           animate={{ clipPath: 'inset(0 0 0 0%)', scale: 1 }}
           transition={{ duration: 1.15, delay: 0.08, ease: easeOut }}
         >
-          <img
-            src="./assets/generated/premium-hero.webp"
-            alt="A diverse group of business leaders in a Dubai office"
-            fetchPriority="high"
-          />
+          <picture>
+            <source
+              media="(max-width: 720px)"
+              srcSet="./assets/generated/premium-hero-leadership-mobile.jpg"
+            />
+            <img
+              src="./assets/generated/premium-hero-leadership.jpg"
+              alt="Four business professionals together in a Dubai office"
+              fetchPriority="high"
+            />
+          </picture>
         </Motion.figure>
 
         <div className="premium-hero__trace" aria-hidden="true">
