@@ -1,0 +1,137 @@
+{
+  "base": "https://abdulnafa.github.io/synthify-redesign-mockup/",
+  "date": "2026-11-02T05:49:35.440Z",
+  "checks": [
+    {
+      "name": "Landscape drawer opens and locks page",
+      "passed": true
+    },
+    {
+      "name": "Landscape drawer scroll reaches Contact and consultation",
+      "passed": true,
+      "evidence": {
+        "scrollTop": 209,
+        "scrollHeight": 599,
+        "clientHeight": 390,
+        "targets": [
+          {
+            "text": "Contact",
+            "top": 217,
+            "bottom": 283,
+            "visible": true
+          },
+          {
+            "text": "Book a consultation",
+            "top": 308,
+            "bottom": 366,
+            "visible": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "Escape closes drawer, restores focus and page scrolling",
+      "passed": true
+    },
+    {
+      "name": "Skip link preserves job route and focuses main content",
+      "passed": true,
+      "evidence": {
+        "hash": "#/jobs",
+        "focus": "main-content",
+        "h1": "Your next move starts here."
+      }
+    },
+    {
+      "name": "View open roles preserves route, focuses roles and clears sticky header",
+      "passed": true,
+      "evidence": {
+        "hash": "#/jobs",
+        "focus": "open-roles",
+        "top": 216,
+        "headerBottom": 96
+      }
+    },
+    {
+      "name": "Jobs search displays no-results state",
+      "passed": true
+    },
+    {
+      "name": "Clearing job search restores all roles",
+      "passed": true,
+      "evidence": {
+        "startingCount": 4,
+        "finalCount": 4
+      }
+    },
+    {
+      "name": "FAQ opens answers and closes previous answer",
+      "passed": true,
+      "evidence": [
+        "false",
+        "true",
+        "false",
+        "false",
+        "false",
+        "false",
+        "false"
+      ]
+    },
+    {
+      "name": "FAQ keyboard navigation moves to next question",
+      "passed": true
+    },
+    {
+      "name": "Application modal opens within 320px viewport and takes focus",
+      "passed": true,
+      "evidence": {
+        "exists": true,
+        "left": 12,
+        "right": 308,
+        "top": 12,
+        "bottom": 728,
+        "locked": true,
+        "focus": "application-modal__close"
+      }
+    },
+    {
+      "name": "Application modal scroll reaches submit without horizontal overflow",
+      "passed": true,
+      "evidence": {
+        "scrollTop": 501,
+        "top": 646.125,
+        "bottom": 702.125,
+        "width": 320,
+        "viewport": 320,
+        "dialogClientWidth": 296,
+        "dialogScrollWidth": 296,
+        "overflowingChildren": []
+      }
+    },
+    {
+      "name": "Application Escape closes and restores Apply button focus",
+      "passed": true
+    },
+    {
+      "name": "Contact submit receives real pointer hover and retains label",
+      "passed": true,
+      "evidence": {
+        "text": "Send enquiry",
+        "hovered": true,
+        "color": "rgb(4, 19, 31)",
+        "background": "rgb(66, 185, 232)",
+        "isolation": "auto",
+        "beforeZIndex": "-1",
+        "beforeBackground": "rgb(110, 209, 242)",
+        "beforeTransform": "matrix(1, 0, 0, 1, 0, 0)",
+        "width": 139.671875
+      }
+    },
+    {
+      "name": "No browser exceptions or error logs",
+      "passed": true,
+      "evidence": []
+    }
+  ],
+  "passed": true
+}

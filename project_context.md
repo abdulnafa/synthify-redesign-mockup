@@ -34,7 +34,7 @@
 
 ### In progress
 
-- [ ] Publish the site-wide layout corrections and verify the public GitHub Pages build. Local responsive, visual, interaction and production-build checks are completed.
+- None. Requested design/layout QA and publication are completed.
 
 ### Pending / next
 
@@ -51,6 +51,7 @@
 - [x] 2026-09-22: Created root memory files from the supplied templates and captured durable project context. Documentation-only change; app behavior unchanged.
 - [x] Existing client-review mockup is live on GitHub Pages. No deployment was made during memory setup.
 - [x] 2026-11-02: Replaced the homepage hero with separate professional desktop/mobile compositions based on the four supplied portraits, fixed mobile headline/photo clipping, and published the verified result to GitHub Pages.
+- [x] 2026-11-02: Completed proactive 22-page desktop/tablet/mobile QA, corrected the reported hero clipping plus confirmed responsive/navigation/dialog defects, and published commit `5d9ae5d`. GitHub Pages run `41396100237` succeeded; live hero and interaction checks passed.
 
 ## Client communication log
 
@@ -62,7 +63,7 @@
 | 2026-09-22 | Google Forms/Drive query | Asked about storing applications with Google for export; branded form to Sheets/private Drive recommended. | Answered; client decision waiting |
 | 2026-09-22 | Project-memory instruction | Requested template-based root memory files, status tracking, privacy, and validation. | Completed after validation |
 | 2026-11-02 | Hero image change | Supplied four portraits and a screenshot; requested the homepage banner show those faces clearly and professionally, then asked to make it live. | Completed; live verified |
-| 2026-11-02 | Design/layout QA | User flagged clipped headline lettering and bottom-edge buttons, and asked for all design/layout issues to be checked proactively. | In progress |
+| 2026-11-02 | Design/layout QA | User flagged clipped headline lettering and bottom-edge buttons, and asked for all design/layout issues to be checked proactively. | Completed; fixes live and verified |
 
 ## Key technical notes
 
@@ -77,6 +78,9 @@
 - Fixed short-screen drawer scrolling and dialog semantics, HashRouter skip/open-roles section navigation, button hover-label visibility, and the hidden CV input causing horizontal overflow inside the application modal. No backend/data-submission changes were made.
 
 ## Latest validation
+
+- [x] 2026-11-02 live verification: HTTP 200 public HTML serves `index-HFkuoRKJ.js` / `index-1LajORqU.css`. Six live hero sizes and both CTA destinations passed; live interaction suite passed all 14 checks with no browser errors. Desktop/mobile screenshots visually confirm full headline lettering, button clearance and all four portraits. QA summary and selected local/live evidence are in `testing/layout-qa-2026-11-02.md` and `testing/layout-evidence-2026-11-02/`.
+- Scope boundary: Chrome emulation and normal/reduced-motion spot checks were used; physical Safari/iOS/Firefox devices and all possible zoom/viewport combinations were not certified. Recruitment forms still remain previews, not persistent submissions.
 
 - [x] 2026-11-02 site-wide QA: all 22 routes passed at 1440x900, 768x1024, and 320x740 (66 checks), with no detected horizontal/text overflow, broken images or browser errors. Full-page screenshots reviewed for visual defects. Final card/icon refinements passed 15 additional checks across 320/390/720px and visual review of the five changed mobile pages.
 - [x] Final `npm.cmd run lint`, `npm.cmd run build`, and `git diff --check` passed. Reusable checks, selected screenshots, and QA notes retained under `testing/`.

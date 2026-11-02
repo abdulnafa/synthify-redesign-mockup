@@ -27,7 +27,7 @@
 - The user supplied four specific executive portraits and a screenshot of the current Synthify homepage. They want those four recognizable faces clearly shown in a professional homepage hero and asked for the result to be published live.
 - Desktop/mobile banner variants now use those four portraits; small-screen headline and face cropping were fixed. The updated mockup is live at https://abdulnafa.github.io/synthify-redesign-mockup/ and desktop/mobile browser checks passed.
 - User subsequently flagged headline descender clipping and hero buttons at the bottom edge. They expect proactive checking of all page designs and responsive layouts, rather than relying on the client to identify defects.
-- Follow-up QA corrected hero typography/spacing, responsive headings/cards, mobile navigation and application-popup overflow, section links and button hover states. Local 22-page responsive and interaction checks passed; publication verification is pending. Tablet/mobile content may scroll vertically to preserve readable text and all four portraits.
+- Follow-up QA corrected hero typography/spacing, responsive headings/cards, mobile navigation and application-popup overflow, section links and button hover states. All 22 pages passed the local three-size matrix, followed by targeted mobile checks; fixes are now live and public six-size hero / 14-interaction checks passed. Tablet/mobile content may scroll vertically to preserve readable text and all four portraits. No client action is required for this layout task; final design/backend decisions remain pending separately.
 
 ## Open questions / assumptions
 
