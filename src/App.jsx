@@ -31,15 +31,28 @@ const DEFAULT_MOTION_TRANSITION = {
 export default function App() {
   const location = useLocation()
 
+  const skipToContent = (event) => {
+    event.preventDefault()
+    const content = document.getElementById('main-content')
+    content?.focus({ preventScroll: true })
+    content?.scrollIntoView({ block: 'start', behavior: 'auto' })
+  }
+
   return (
     <MotionConfig reducedMotion="user" transition={DEFAULT_MOTION_TRANSITION}>
       <div className="site-shell">
-        <a className="skip-link" href="#main-content">Skip to content</a>
+        <a
+          className="skip-link"
+          href={`#${location.pathname}${location.search}#main-content`}
+          onClick={skipToContent}
+        >
+          Skip to content
+        </a>
         <PageMeta />
         <ScrollToTop />
         <ScrollProgress />
         <SiteHeader />
-        <main id="main-content">
+        <main id="main-content" tabIndex={-1}>
           <AnimatePresence initial={false} mode="wait">
             <RouteStage key={location.pathname} routeKey={location.pathname}>
               <Routes location={location}>

@@ -90,7 +90,7 @@ function HomePage() {
         >
           <picture>
             <source
-              media="(max-width: 720px)"
+              media="(max-width: 1024px)"
               srcSet="./assets/generated/premium-hero-leadership-mobile.jpg"
             />
             <img
@@ -100,12 +100,6 @@ function HomePage() {
             />
           </picture>
         </Motion.figure>
-
-        <div className="premium-hero__trace" aria-hidden="true">
-          <span />
-          <span />
-          <span />
-        </div>
 
         <div className="container premium-hero__grid">
           <div className="premium-hero__copy">

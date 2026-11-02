@@ -22,6 +22,7 @@
 - [x] Client-facing drafts should be concise Roman Urdu in one plain-text copy box with WhatsApp-friendly line spacing.
 - [x] Maintain root rules.md, project_context.md, and chat.md as durable project memory.
 - [x] 2026-11-02: Replace the homepage hero's four generic people with the four supplied client portraits, keeping all faces clear and the banner professional; publish the result live.
+- [x] 2026-11-02: User requests a proactive site-wide design/layout audit and fixes across pages and screen sizes; supplied evidence of a clipped headline descender and hero buttons touching the section boundary. Publish the verified corrections under the existing live-site authorization.
 
 ### Assumptions awaiting confirmation
 
@@ -33,7 +34,7 @@
 
 ### In progress
 
-- None for the approved hero-image task; recruitment intake work remains pending client decisions below.
+- [ ] Publish the site-wide layout corrections and verify the public GitHub Pages build. Local responsive, visual, interaction and production-build checks are completed.
 
 ### Pending / next
 
@@ -61,6 +62,7 @@
 | 2026-09-22 | Google Forms/Drive query | Asked about storing applications with Google for export; branded form to Sheets/private Drive recommended. | Answered; client decision waiting |
 | 2026-09-22 | Project-memory instruction | Requested template-based root memory files, status tracking, privacy, and validation. | Completed after validation |
 | 2026-11-02 | Hero image change | Supplied four portraits and a screenshot; requested the homepage banner show those faces clearly and professionally, then asked to make it live. | Completed; live verified |
+| 2026-11-02 | Design/layout QA | User flagged clipped headline lettering and bottom-edge buttons, and asked for all design/layout issues to be checked proactively. | In progress |
 
 ## Key technical notes
 
@@ -70,9 +72,16 @@
 - For basic Google intake, a secure server integration could save fields to Sheets and CVs to private Drive, storing the file reference beside the row. That is not the same as sending custom-form responses into Google Forms.
 - Sheets/Drive support collection and export, not automatic CV parsing or relevance ranking without extra processing. Earlier cost figures were illustrative, not approved budgets or guaranteed prices.
 - CVs are personal data: keep storage private and never place keys or credentials in frontend code, GitHub Pages, or project Markdown.
-- Homepage hero uses separate generated desktop and mobile photographs based on the four client-supplied portraits: `public/assets/generated/premium-hero-leadership.jpg` and `premium-hero-leadership-mobile.jpg`. A responsive `<picture>` chooses the mobile version at 720px and below. Mobile headline sizing, photo-strip height, and hero minimum height were adjusted to avoid clipping and keep the faces in view.
+- Homepage hero uses separate generated desktop and mobile photographs based on the four client-supplied portraits: `public/assets/generated/premium-hero-leadership.jpg` and `premium-hero-leadership-mobile.jpg`. A responsive `<picture>` chooses the mobile composition at 1024px and below. Stacked tablet/mobile layouts can scroll vertically to keep text readable and faces intact.
+- 2026-11-02 layout audit: corrected hero reveal-mask/line-height clipping and CTA bottom clearance; improved header contrast, mobile heading widths and wrapping, process alignment, card spacing and check-icon sizing. Removed decorative lines crossing hero copy.
+- Fixed short-screen drawer scrolling and dialog semantics, HashRouter skip/open-roles section navigation, button hover-label visibility, and the hidden CV input causing horizontal overflow inside the application modal. No backend/data-submission changes were made.
 
 ## Latest validation
+
+- [x] 2026-11-02 site-wide QA: all 22 routes passed at 1440x900, 768x1024, and 320x740 (66 checks), with no detected horizontal/text overflow, broken images or browser errors. Full-page screenshots reviewed for visual defects. Final card/icon refinements passed 15 additional checks across 320/390/720px and visual review of the five changed mobile pages.
+- [x] Final `npm.cmd run lint`, `npm.cmd run build`, and `git diff --check` passed. Reusable checks, selected screenshots, and QA notes retained under `testing/`.
+- [x] Six hero viewport tests passed, including 1366x650 short laptop and 1024x768 tablet; headline descender, CTA clearance, responsive image selection and both CTA routes passed. Normal-motion hero animation/service selection and four missing-route fallbacks also passed.
+- [x] All 14 interaction checks passed: landscape drawer, Escape/focus/scroll restoration, skip link, open roles, job search empty/reset, FAQ mouse/keyboard, 320px application popup and contact hover. Modal now has matching 296px client/scroll widths with no overflowing children.
 
 - [x] 2026-09-22: Confirmed the actual repo path and absence of all three memory files before creation; read supplied templates in rules/context/chat order.
 - [x] 2026-09-22: Read created root files in required order; audited README, deployment, package, and targeted form source. Confirmed forms are frontend-only.

@@ -10,9 +10,11 @@ const outputDir = resolve(process.argv[3] || join(tmpdir(), 'synthify-hero-check
 const profileDir = await mkdtemp(join(tmpdir(), 'synthify-chrome-qa-'))
 const viewports = [
   { name: 'desktop', width: 1600, height: 900 },
+  { name: 'short-laptop', width: 1366, height: 650 },
   { name: 'mobile-390', width: 390, height: 844 },
   { name: 'mobile-320', width: 320, height: 740 },
   { name: 'tablet-720', width: 720, height: 900 },
+  { name: 'tablet-1024', width: 1024, height: 768 },
 ]
 
 const chrome = spawn(chromePath, [
@@ -83,7 +85,7 @@ try {
       width: viewport.width,
       height: viewport.height,
       deviceScaleFactor: 1,
-      mobile: viewport.width <= 720,
+      mobile: viewport.width <= 1024,
       screenWidth: viewport.width,
       screenHeight: viewport.height,
     }, sessionId)
@@ -108,6 +110,8 @@ try {
         width: innerWidth,
         scrollWidth: document.documentElement.scrollWidth,
         image: document.querySelector('.premium-hero__media img').currentSrc,
+        actionBottom: document.querySelector('.premium-hero__actions').getBoundingClientRect().bottom,
+        heroBottom: document.querySelector('.premium-hero').getBoundingClientRect().bottom,
         titleRight: Math.ceil(Math.max(...[...document.querySelectorAll('.premium-hero__title-line')].map((line) => line.getBoundingClientRect().right)))
       })`,
       returnByValue: true,
@@ -116,7 +120,8 @@ try {
     assert.equal(metrics.width, viewport.width, `${viewport.name}: wrong viewport width`)
     assert.ok(metrics.scrollWidth <= metrics.width, `${viewport.name}: page overflows horizontally`)
     assert.ok(metrics.titleRight <= metrics.width, `${viewport.name}: headline is clipped`)
-    assert.equal(metrics.image.includes('mobile'), viewport.width <= 720, `${viewport.name}: wrong hero image selected`)
+    assert.equal(metrics.image.includes('mobile'), viewport.width <= 1024, `${viewport.name}: wrong hero image selected`)
+    assert.ok(metrics.actionBottom <= metrics.heroBottom - 24, `${viewport.name}: hero buttons need bottom breathing room`)
 
     const screenshot = await send('Page.captureScreenshot', {
       format: 'png',

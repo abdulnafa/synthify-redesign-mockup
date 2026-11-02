@@ -237,7 +237,12 @@ function SiteHeader() {
               aria-label="Close navigation menu"
               onClick={closeMenu}
             />
-            <div className="mobile-menu__panel">
+            <div
+              className="mobile-menu__panel"
+              role="dialog"
+              aria-modal="true"
+              aria-label="Navigation menu"
+            >
               <div className="mobile-menu__topbar">
                 <span className="mobile-menu__label">Menu</span>
                 <button

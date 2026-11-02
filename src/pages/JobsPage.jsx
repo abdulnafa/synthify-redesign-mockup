@@ -1,4 +1,4 @@
-import { useDeferredValue, useState } from 'react'
+import { useDeferredValue, useRef, useState } from 'react'
 import { ArrowRight, Search } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import Reveal from '../components/motion/Reveal.jsx'
@@ -8,6 +8,7 @@ export default function JobsPage() {
   const [keyword, setKeyword] = useState('')
   const [location, setLocation] = useState('All locations')
   const [sector, setSector] = useState('All sectors')
+  const openRolesRef = useRef(null)
   const deferredKeyword = useDeferredValue(keyword.trim().toLowerCase())
   const locations = ['All locations', ...new Set(jobs.map((job) => job.location))]
   const sectors = ['All sectors', ...new Set(jobs.map((job) => job.sector))]
@@ -20,11 +21,15 @@ export default function JobsPage() {
     <>
       <section className="page-hero page-hero--jobs">
         <div className="container page-hero__grid">
-          <Reveal as="div" className="page-hero__copy" amount={0.35}><h1>Your next move starts here.</h1><p>Explore opportunities selected by recruiters who understand the role, the market and the person behind the CV.</p><a className="button button--primary" href="#open-roles">View open roles <ArrowRight aria-hidden="true" /></a></Reveal>
+          <Reveal as="div" className="page-hero__copy" amount={0.35}><h1>Your next move starts here.</h1><p>Explore opportunities selected by recruiters who understand the role, the market and the person behind the CV.</p><a className="button button--primary" href="#/jobs#open-roles" onClick={(event) => {
+            event.preventDefault()
+            openRolesRef.current?.focus({ preventScroll: true })
+            openRolesRef.current?.scrollIntoView({ block: 'start', behavior: 'auto' })
+          }}>View open roles <ArrowRight aria-hidden="true" /></a></Reveal>
           <Reveal as="div" className="page-hero__media" direction="left" delay={0.12} amount={0.25}><img src="./assets/generated/career-conversation.webp" alt="A recruiter in a career conversation with a professional" /></Reveal>
         </div>
       </section>
-      <section className="section section--white jobs-section" id="open-roles">
+      <section className="section section--white jobs-section" id="open-roles" ref={openRolesRef} tabIndex={-1}>
         <div className="container">
           <form className="job-filters" onSubmit={(event) => event.preventDefault()} role="search">
             <label className="search-field"><Search aria-hidden="true" /><span className="sr-only">Role or keyword</span><input value={keyword} onChange={(event) => setKeyword(event.target.value)} placeholder="Role or keyword" /></label>
