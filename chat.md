@@ -25,7 +25,7 @@
 ### 2026-11-02
 
 - The user supplied four specific executive portraits and a screenshot of the current Synthify homepage. They want those four recognizable faces clearly shown in a professional homepage hero and asked for the result to be published live.
-- Local desktop/mobile banner variants now use those four portraits; small-screen headline and face cropping were fixed. Visual/browser checks passed locally. Live GitHub Pages publication was still pending at this entry.
+- Desktop/mobile banner variants now use those four portraits; small-screen headline and face cropping were fixed. The updated mockup is live at https://abdulnafa.github.io/synthify-redesign-mockup/ and desktop/mobile browser checks passed.
 
 ## Open questions / assumptions
 

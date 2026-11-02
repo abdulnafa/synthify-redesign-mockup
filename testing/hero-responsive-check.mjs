@@ -90,9 +90,9 @@ try {
     await send('Page.navigate', { url: siteUrl }, sessionId)
 
     let ready = false
-    for (let attempt = 0; attempt < 100; attempt += 1) {
+    for (let attempt = 0; attempt < 300; attempt += 1) {
       const response = await send('Runtime.evaluate', {
-        expression: "document.readyState === 'complete' && !!document.querySelector('.premium-hero__media img')?.naturalWidth",
+        expression: "document.readyState === 'complete' && !!document.querySelector('.premium-hero__media img')?.complete && !!document.querySelector('.premium-hero__media img')?.naturalWidth",
         returnByValue: true,
       }, sessionId)
       ready = response.result.value === true
@@ -100,7 +100,8 @@ try {
       await delay(100)
     }
     assert.ok(ready, `${viewport.name}: hero image did not load`)
-    await delay(250)
+    // Let the entrance reveal finish before evaluating the visible banner.
+    await delay(1600)
 
     const response = await send('Runtime.evaluate', {
       expression: `JSON.stringify({

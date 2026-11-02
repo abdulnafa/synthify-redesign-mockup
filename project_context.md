@@ -33,7 +33,7 @@
 
 ### In progress
 
-- [ ] 2026-11-02: Four-person desktop/mobile hero and responsive fixes are locally complete and tested; GitHub Pages publishing and live verification remain pending.
+- None for the approved hero-image task; recruitment intake work remains pending client decisions below.
 
 ### Pending / next
 
@@ -49,6 +49,7 @@
 
 - [x] 2026-09-22: Created root memory files from the supplied templates and captured durable project context. Documentation-only change; app behavior unchanged.
 - [x] Existing client-review mockup is live on GitHub Pages. No deployment was made during memory setup.
+- [x] 2026-11-02: Replaced the homepage hero with separate professional desktop/mobile compositions based on the four supplied portraits, fixed mobile headline/photo clipping, and published the verified result to GitHub Pages.
 
 ## Client communication log
 
@@ -59,7 +60,7 @@
 | Earlier; logged 2026-09-22 | Hosting query | Asked whether Hostinger could reduce running cost. | Answered conceptually; provider not selected |
 | 2026-09-22 | Google Forms/Drive query | Asked about storing applications with Google for export; branded form to Sheets/private Drive recommended. | Answered; client decision waiting |
 | 2026-09-22 | Project-memory instruction | Requested template-based root memory files, status tracking, privacy, and validation. | Completed after validation |
-| 2026-11-02 | Hero image change | Supplied four portraits and a screenshot; requested the homepage banner show those faces clearly and professionally, then asked to make it live. | In progress |
+| 2026-11-02 | Hero image change | Supplied four portraits and a screenshot; requested the homepage banner show those faces clearly and professionally, then asked to make it live. | Completed; live verified |
 
 ## Key technical notes
 
@@ -78,4 +79,5 @@
 - [x] 2026-09-22: Verified all three files exist and are non-empty; rules.md matches the supplied template; required context/chat sections are present; no starter placeholders remain. Git status shows only these three new Markdown files. No application code changed, so no build or browser test was needed.
 - [x] 2026-11-02: `npm.cmd run lint`, `npm.cmd run build`, and `git diff --check` passed after the hero changes.
 - [x] 2026-11-02: Reusable Chrome DevTools responsive check in `testing/hero-responsive-check.mjs` passed at 1600×900, 720×900, 390×844, and 320×740; correct image selection, no horizontal/title clipping, image loading, and Hire Talent / Find your next role destinations passed. Screenshots visually confirmed all four faces visible at desktop and mobile widths. Browser plugin was unavailable, so local Chrome DevTools was used.
-- [ ] 2026-11-02: Live GitHub Pages still serves the previous banner; verify new assets and rendered page only after deployment succeeds.
+- [x] 2026-11-02: Pushed hero commit `cab0581` to `main`; GitHub Pages workflow run `41392915523` completed successfully. Public HTML references the new build, and both new hero JPEGs return HTTP 200.
+- [x] 2026-11-02: Ran the responsive browser check against the public site at 1600×900, 720×900, 390×844, and 320×740. All checks passed; screenshots after full image download and animation visually confirmed four visible faces on desktop and mobile. Both hero CTAs navigated correctly and no JavaScript exceptions were reported.
