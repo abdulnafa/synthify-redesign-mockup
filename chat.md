@@ -29,12 +29,15 @@
 - User subsequently flagged headline descender clipping and hero buttons at the bottom edge. They expect proactive checking of all page designs and responsive layouts, rather than relying on the client to identify defects.
 - Follow-up QA corrected hero typography/spacing, responsive headings/cards, mobile navigation and application-popup overflow, section links and button hover states. All 22 pages passed the local three-size matrix, followed by targeted mobile checks; fixes are now live and public six-size hero / 14-interaction checks passed. Tablet/mobile content may scroll vertically to preserve readable text and all four portraits. No client action is required for this layout task; final design/backend decisions remain pending separately.
 
-## Open questions / assumptions
+### 2026-12-11
 
 - 2026-12-11: User supplied `synthify-website (1).html` and wants its new pages/sections/content integrated into the current professional mockup, not a wholesale replacement of the approved design.
-- User confirmed resuming the interrupted integration. New reference content/pages are now implemented and locally verified while retaining the approved design, legacy service links, jobs, published article and existing colleagues. Publication verification is pending.
+- User confirmed resuming the interrupted integration. New reference content/pages are now implemented and live while retaining the approved design, legacy service links, jobs, published article and existing colleagues. Local QA passed 135 responsive checks across 45 routes; public-site verification passed 33 interaction checks and six hero viewport checks plus both CTA destinations.
 - Client-supplied contact details are now umar@synthify.ae / +971 50 275 8627; offices are Al Karama Dubai, SMCHS Karachi, and KSA Coming soon. Unconfirmed staff roles/photos and forthcoming articles remain clearly unfinished; no invented details or backend functionality were added.
 
+## Open questions / assumptions
+
+- Await five missing new team portraits and confirmation of Hamza Ali / Syeda Yasmeen Fatima roles. Forms remain clearly labelled previews until a backend is selected and implemented.
 - Await choice between Google Sheets/Drive, existing Zoho Recruit, or a dedicated recruitment backend.
 - Confirm if CV parsing and relevance ranking are needed in phase one.
 - Confirm expected volume, file formats, retention, account ownership, hosting/data-location requirements, and budget before implementation.

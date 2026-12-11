@@ -36,7 +36,7 @@
 
 ### In progress
 
-- [ ] 2026-12-11: Implementation and local QA completed. Publish the verified reference-content update and confirm the public deployment.
+- None for the reference-content integration; implementation, publication and public verification are complete.
 
 ### Pending / next
 
@@ -52,6 +52,7 @@
 
 ### Completed
 
+- [x] 2026-12-11: Integrated the reference HTML content and pages, completed local responsive/interaction QA, and published application commit `0413c16` to GitHub Pages. Deployment run `48799067236` succeeded. Public-site verification passed all 33 new interactions, six hero viewport checks and both hero CTA destinations.
 - [x] 2026-09-22: Created root memory files from the supplied templates and captured durable project context. Documentation-only change; app behavior unchanged.
 - [x] Existing client-review mockup is live on GitHub Pages. No deployment was made during memory setup.
 - [x] 2026-11-02: Replaced the homepage hero with separate professional desktop/mobile compositions based on the four supplied portraits, fixed mobile headline/photo clipping, and published the verified result to GitHub Pages.
@@ -61,7 +62,7 @@
 
 | Date | Type | Summary | Status |
 | --- | --- | --- | --- |
-| 2026-12-11 | HTML content update | User supplied a new standalone website HTML and requested incorporation of new sections, content and pages. | In progress |
+| 2026-12-11 | HTML content update | User supplied a new standalone website HTML, then confirmed creation/resumption of its new sections, content and pages within the existing design. | Completed; published and live verified |
 | Earlier; logged 2026-09-22 | Design feedback | More professional animations, viewport fit, updated nav and hero; top CTA remains Book a consultation. | Answered in mockup; final approval pending |
 | Earlier; logged 2026-09-22 | Recruitment query | Asked about Zoho-like upload, parsing, saving/retrieval, matching, and monthly cost. | Answered conceptually; decision waiting |
 | Earlier; logged 2026-09-22 | Hosting query | Asked whether Hostinger could reduce running cost. | Answered conceptually; provider not selected |
@@ -90,6 +91,7 @@
 
 ## Latest validation
 
+- [x] 2026-12-11 live verification: GitHub Pages returned HTTP 200 and serves `index-C2utFXv5.js` / `index-uOujt71F.css`. All 33 public interaction checks passed with zero browser errors and 41 recognized internal destinations. Six live hero viewports and both CTA destinations passed; image-ready desktop/mobile screenshots visually confirmed full headline lettering, button clearance and all four faces. Live reports/screenshots are retained in `testing/reference-evidence-2026-12-11/`.
 - [x] 2026-12-11: 537 source/data/asset assertions, 135 responsive route checks across 45 routes, 33 new interaction checks, 14 existing interaction checks, eight corporate form/PDF checks and six hero viewport regressions passed. No reported browser errors or broken images; screenshot review passed. Final lint/build/diff checks passed. See `testing/reference-integration-2026-12-11.md`.
 - Temporary duplicate QA capture directories and synthetic PDF fixtures are retained after a tool-policy cleanup rejection; no user-created files were removed. Useful test evidence is copied into the project testing folder.
 

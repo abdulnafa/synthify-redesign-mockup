@@ -55,7 +55,11 @@ node testing/hero-responsive-check.mjs <site URL> <evidence directory>
 
 ## Publication
 
-Pending: publish verified application and rerun public-site interaction/hero checks.
+Completed: application commit `0413c16c30ebaf11be24c8c8cf54e48a54344445` was pushed to `main`. GitHub Pages workflow run `48799067236` completed successfully. The public page returned HTTP 200 and references `index-C2utFXv5.js` / `index-uOujt71F.css`.
+
+Live URL: https://abdulnafa.github.io/synthify-redesign-mockup/
+
+Public verification passed all 33 new interaction checks, with zero browser errors and 41 recognized internal destinations. Six hero viewport checks and both CTA destinations also passed. Image-ready desktop dropdown, filtered industry directory and desktop/mobile hero captures were visually reviewed successfully. Selected live evidence is retained alongside the local reports: `reference-interactions-live.json`, `services-dropdown-live.jpg`, and `hero-mobile-live.png`.
 
 ## Remaining boundaries
 
