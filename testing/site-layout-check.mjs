@@ -1,13 +1,13 @@
 import { mkdir, writeFile } from 'node:fs/promises'
 import { join, resolve } from 'node:path'
-import { services, jobs, insights } from '../src/data/siteData.js'
+import { allServices, sectors, jobs, insights } from '../src/data/siteData.js'
 import { openBrowser, delay } from './browser-session.mjs'
 
 const baseUrl = process.argv[2] || 'http://127.0.0.1:5173/'
 const outputDir = resolve(process.argv[3] || 'testing/layout-evidence')
 const mode = process.argv[4] || 'all'
-const routes = ['/', '/about', '/team', '/services', ...services.map(({ slug }) => `/services/${slug}`),
-  '/sectors', '/jobs', ...jobs.map(({ slug }) => `/jobs/${slug}`), '/careers', '/insights',
+const routes = ['/', '/about', '/team', '/services', ...allServices.map(({ slug }) => `/services/${slug}`),
+  '/sectors', '/industries', ...sectors.map(({ slug }) => `/industries/${slug}`), '/emiratization', '/saudization', '/jobs', ...jobs.map(({ slug }) => `/jobs/${slug}`), '/careers', '/insights',
   ...insights.map(({ slug }) => `/insights/${slug}`), '/faq', '/contact', '/privacy', '/terms']
 const sizes = mode === 'hero' ? [[1366, 650], [1440, 900], [1024, 768], [768, 1024], [390, 844], [320, 568], [844, 390]] : mode === 'mobile' ? [[320, 740], [390, 844], [720, 900]] : [[1440, 900], [768, 1024], [320, 740]]
 const selectedRoutes = process.argv[5]?.split(',') || (mode === 'hero' ? ['/'] : routes)

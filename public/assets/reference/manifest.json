@@ -1,0 +1,324 @@
+{
+  "source": "synthify-website (1).html",
+  "sourceSha256": "e5ccd4efa0efc4a2ff933e48b93b99d779c1b19b4dc3d5fb6e4792e13019772a",
+  "assets": [
+    {
+      "file": "industry-technology-ai-it-card.webp",
+      "origin": "CSS --c-technology-ai-it",
+      "bytes": 24580,
+      "sha256": "02ab25364518f65fe11b2b43f77bc86bd9791937e320b3186a523ff7bd566e6b"
+    },
+    {
+      "file": "industry-technology-ai-it-hero.webp",
+      "origin": "CSS --h-technology-ai-it",
+      "bytes": 33976,
+      "sha256": "3dccb50bdf4388f1d007c72059580f51111af4c6ee431cc6f8da65bb4a7c8724"
+    },
+    {
+      "file": "industry-construction-card.webp",
+      "origin": "CSS --c-construction",
+      "bytes": 23392,
+      "sha256": "eea21350f0cf0c1c5a5a7e026f388565a63545f43d3f5cc86ddbfbbb8fe0f857"
+    },
+    {
+      "file": "industry-construction-hero.webp",
+      "origin": "CSS --h-construction",
+      "bytes": 31824,
+      "sha256": "96c5c7925248ea3faade9193adb23c8f03ba03bb85db30e264e5e2667066dfc0"
+    },
+    {
+      "file": "industry-real-estate-card.webp",
+      "origin": "CSS --c-real-estate",
+      "bytes": 21644,
+      "sha256": "6bcf623ae102ee87c1bac7b36939a4e7b55e7dd9af0f1dbabfc57befc50277a1"
+    },
+    {
+      "file": "industry-real-estate-hero.webp",
+      "origin": "CSS --h-real-estate",
+      "bytes": 30322,
+      "sha256": "cc71d2da8d51fa66c6a5b46ab7db2e93f2afccfc013e4b47948961dc6bb580e2"
+    },
+    {
+      "file": "industry-oil-gas-energy-card.webp",
+      "origin": "CSS --c-oil-gas-energy",
+      "bytes": 34982,
+      "sha256": "b8162f74cff30a0712be054aa67588c87d7420c8a9606307df3a51ef47a12002"
+    },
+    {
+      "file": "industry-oil-gas-energy-hero.webp",
+      "origin": "CSS --h-oil-gas-energy",
+      "bytes": 53674,
+      "sha256": "fe25ca8ae1ebcf3b63fc1bda1c3399ab7711e68f709231b6b84515a472848572"
+    },
+    {
+      "file": "industry-banking-financial-services-card.webp",
+      "origin": "CSS --c-banking-financial-services",
+      "bytes": 24452,
+      "sha256": "0962f754c27935cc2e42c1953178263542712d367c214b9701303553d8bb86b3"
+    },
+    {
+      "file": "industry-banking-financial-services-hero.webp",
+      "origin": "CSS --h-banking-financial-services",
+      "bytes": 34670,
+      "sha256": "ebc430186df38aa0b38dba4f81aa9bc41697d5add96157ba85292abfe737e4af"
+    },
+    {
+      "file": "industry-healthcare-card.webp",
+      "origin": "CSS --c-healthcare",
+      "bytes": 14924,
+      "sha256": "701ade851e3f1f449cbc3b7051e6235954984436a2d25260d4c82c5641a82ce4"
+    },
+    {
+      "file": "industry-healthcare-hero.webp",
+      "origin": "CSS --h-healthcare",
+      "bytes": 17932,
+      "sha256": "e1d65347ae400953056b2580a49ea58ce150f6e261b7824e75a3524f824b3fe7"
+    },
+    {
+      "file": "industry-manufacturing-card.webp",
+      "origin": "CSS --c-manufacturing",
+      "bytes": 46630,
+      "sha256": "fbf81d436fe93120e8a42289c100b54ab6a349d32cbade44f2c8d719267728e2"
+    },
+    {
+      "file": "industry-manufacturing-hero.webp",
+      "origin": "CSS --h-manufacturing",
+      "bytes": 60914,
+      "sha256": "5455abdabf1c7dd77134c3b1da7e7425c18a9bfcae9da669e62d003f9a009a48"
+    },
+    {
+      "file": "industry-professional-services-card.webp",
+      "origin": "CSS --c-professional-services",
+      "bytes": 17348,
+      "sha256": "fd8ad8387f4409c7abc1041e0598ae1d5de8de5551ee1f72c358009b7672c604"
+    },
+    {
+      "file": "industry-professional-services-hero.webp",
+      "origin": "CSS --h-professional-services",
+      "bytes": 19002,
+      "sha256": "95e7327e4c174ce0b6d3101be226bdb009805ce601f93d3294270bea60ffc28f"
+    },
+    {
+      "file": "industry-insurance-reinsurance-card.webp",
+      "origin": "CSS --c-insurance-reinsurance",
+      "bytes": 25384,
+      "sha256": "477a1778c4f82faca74a5b6f008875c980aa5abf028881d3616aa1009ff1a632"
+    },
+    {
+      "file": "industry-insurance-reinsurance-hero.webp",
+      "origin": "CSS --h-insurance-reinsurance",
+      "bytes": 33648,
+      "sha256": "e3a1781c6c58fb61588044c68f9e262e04c7919449cd832489d3163d30e5d279"
+    },
+    {
+      "file": "industry-hospitality-card.webp",
+      "origin": "CSS --c-hospitality",
+      "bytes": 27410,
+      "sha256": "d45ea0e5ded4bf9c6e39ed5a45dda70380e466b25d043bcdef9603365cb64496"
+    },
+    {
+      "file": "industry-hospitality-hero.webp",
+      "origin": "CSS --h-hospitality",
+      "bytes": 35918,
+      "sha256": "130b35ed97f626cec16d23721483d666f50dd5b34491ca8da01af9d107cf5081"
+    },
+    {
+      "file": "industry-logistics-aviation-card.webp",
+      "origin": "CSS --c-logistics-aviation",
+      "bytes": 46168,
+      "sha256": "ba8abdabd4cf6f0f2aafdc912daf31042010acf6e5d8e1fff272fcffdcf22baa"
+    },
+    {
+      "file": "industry-logistics-aviation-hero.webp",
+      "origin": "CSS --h-logistics-aviation",
+      "bytes": 60994,
+      "sha256": "af0af2c40164a49feca32d196bdc31ea662b5257e18adb91bfc0085fe7a3cec9"
+    },
+    {
+      "file": "industry-retail-ecommerce-card.webp",
+      "origin": "CSS --c-retail-ecommerce",
+      "bytes": 35804,
+      "sha256": "e87224e0d9f7a09650f287174a8c32c33b49ce2ad7b91531c646835a371f28d0"
+    },
+    {
+      "file": "industry-retail-ecommerce-hero.webp",
+      "origin": "CSS --h-retail-ecommerce",
+      "bytes": 60778,
+      "sha256": "582c1496fd37146089710b43d1e739cf50eec605a19a0069487d9e909df29222"
+    },
+    {
+      "file": "industry-fintech-card.webp",
+      "origin": "CSS --c-fintech",
+      "bytes": 11486,
+      "sha256": "233bee483fe088a518cfe842af2f6d65ef6923b3eeaea02d134bfffd054282e5"
+    },
+    {
+      "file": "industry-fintech-hero.webp",
+      "origin": "CSS --h-fintech",
+      "bytes": 13854,
+      "sha256": "5a5ed912c999f44f45436d90c632e69ad9e7c824cd8a20792632e87551660e79"
+    },
+    {
+      "file": "industry-government-education-card.webp",
+      "origin": "CSS --c-government-education",
+      "bytes": 18872,
+      "sha256": "1a1287996a38689b2f916a740e6272cc653871c42d2c28fa81203574ca606295"
+    },
+    {
+      "file": "industry-government-education-hero.webp",
+      "origin": "CSS --h-government-education",
+      "bytes": 26844,
+      "sha256": "027a3955fe679796e7e3095b5ecb28307cb2841b3821b0932394d0ef8578e678"
+    },
+    {
+      "file": "industry-telecom-media-card.webp",
+      "origin": "CSS --c-telecom-media",
+      "bytes": 13050,
+      "sha256": "f0624dcd080a1f72cc296255350fea17620506160171e81c2ba43373e78e1712"
+    },
+    {
+      "file": "industry-telecom-media-hero.webp",
+      "origin": "CSS --h-telecom-media",
+      "bytes": 15866,
+      "sha256": "2b0aa46908dcf282b2a018399001e04856636eccb58fb3bc2e8ad6f0352e9e4f"
+    },
+    {
+      "file": "industry-printing-packaging-card.webp",
+      "origin": "CSS --c-printing-packaging",
+      "bytes": 33122,
+      "sha256": "8d3bde5bec00033bf4e22f0bed3c42a915e10c3007c701d2fcc9d206c5579cf0"
+    },
+    {
+      "file": "industry-printing-packaging-hero.webp",
+      "origin": "CSS --h-printing-packaging",
+      "bytes": 39408,
+      "sha256": "6cfebec110804a9481f3165464f9581c8b2c27af34f35a2ec7d5aea570ab28ba"
+    },
+    {
+      "file": "industry-security-risk-card.webp",
+      "origin": "CSS --c-security-risk",
+      "bytes": 31766,
+      "sha256": "37e526cd4f6b969fc9e1a0877650a083fce50bb059a31a81b2d9e90aaba315a3"
+    },
+    {
+      "file": "industry-security-risk-hero.webp",
+      "origin": "CSS --h-security-risk",
+      "bytes": 36068,
+      "sha256": "b518ecde2b8f87acafdb830c4a1156b0a457648cc482eb27bb8891a0794dd917"
+    },
+    {
+      "file": "team-umar-farooqui.jpg",
+      "origin": "About portrait: Umar Farooqui",
+      "bytes": 22696,
+      "sha256": "86a51372ad1409447f9c2eadd5ee70272d52c8316bc2aafc4c5151b3857f236b"
+    },
+    {
+      "file": "team-ayesha-parveen.jpg",
+      "origin": "About portrait: Ayesha Parveen",
+      "bytes": 41664,
+      "sha256": "0154508ca68969d4310902eaff3f088e6f901a3c8bdde1e9111ff09a8769091b"
+    },
+    {
+      "file": "team-hamza-ali.jpg",
+      "origin": "About portrait: Hamza Ali",
+      "bytes": 66586,
+      "sha256": "6522a35e587bc27663bd725ad5b25bb5b29497097c9067b12addfc788a61624f"
+    },
+    {
+      "file": "team-syeda-yasmeen-fatima.jpg",
+      "origin": "About portrait: Syeda Yasmeen Fatima",
+      "bytes": 47613,
+      "sha256": "45dd12792696f2142adcf1c9dd75b01ba90cb347cf08bcae38ba4a93d6da8d9a"
+    },
+    {
+      "file": "industry-technology-ai-it-detail.webp",
+      "origin": "Industry detail: technology-ai-it",
+      "bytes": 28370,
+      "sha256": "a1dbcc8045fbf73f28941999dbff7d5b9f634ac4eaa4214e963376591e3164dc"
+    },
+    {
+      "file": "industry-construction-detail.webp",
+      "origin": "Industry detail: construction",
+      "bytes": 33218,
+      "sha256": "61c68a7c1450aceaf249333c10e7660710df7e0033df40d673ebaf7ee64fe34c"
+    },
+    {
+      "file": "industry-real-estate-detail.webp",
+      "origin": "Industry detail: real-estate",
+      "bytes": 30790,
+      "sha256": "aeb2241d72a949fffb511c01b2ed7aa6cc41a6d15d137984b4000adac6d2a972"
+    },
+    {
+      "file": "industry-oil-gas-energy-detail.webp",
+      "origin": "Industry detail: oil-gas-energy",
+      "bytes": 27764,
+      "sha256": "1ab716daba6b9b82953884722d6f75a0bcd077a122643d4c49f5a0d8932ac163"
+    },
+    {
+      "file": "industry-banking-financial-services-detail.webp",
+      "origin": "Industry detail: banking-financial-services",
+      "bytes": 21180,
+      "sha256": "b568133b7a46fecb72ec5e856429609d520e3c7e58dc6d06c97da1143540f138"
+    },
+    {
+      "file": "industry-healthcare-detail.webp",
+      "origin": "Industry detail: healthcare",
+      "bytes": 22404,
+      "sha256": "0f0daa86ed152ea5b4e4aa39bfcd3e39b3d95d1f20ea8a02a9baab3657ea77c5"
+    },
+    {
+      "file": "industry-manufacturing-detail.webp",
+      "origin": "Industry detail: manufacturing",
+      "bytes": 21672,
+      "sha256": "89a88cf56b15407f4c4629bd8c33297a5afe2e10a40148b06a1c405005cd862b"
+    },
+    {
+      "file": "industry-insurance-reinsurance-detail.webp",
+      "origin": "Industry detail: insurance-reinsurance",
+      "bytes": 19630,
+      "sha256": "372c64d94a2554693021d4c5a09cf64606f112a99f01d1945e8cce96a71741c1"
+    },
+    {
+      "file": "industry-hospitality-detail.webp",
+      "origin": "Industry detail: hospitality",
+      "bytes": 15804,
+      "sha256": "7a0d3526bcb22427e63e1f92ad0e92f38fb5563bdd7e878b6b2662338f34d09d"
+    },
+    {
+      "file": "industry-logistics-aviation-detail.webp",
+      "origin": "Industry detail: logistics-aviation",
+      "bytes": 53566,
+      "sha256": "364f8d08bd6fa5a219a75252b27c9916eac20312398c66c1c9ab94959d4ff711"
+    },
+    {
+      "file": "industry-fintech-detail.webp",
+      "origin": "Industry detail: fintech",
+      "bytes": 23862,
+      "sha256": "dc8f750f647da28746e03713a93628afbea901bd1ea0d56d5a74c6f8b7790d9e"
+    },
+    {
+      "file": "industry-government-education-detail.webp",
+      "origin": "Industry detail: government-education",
+      "bytes": 19804,
+      "sha256": "ac98c69d6bf8a3d69790393ce2352377f7386bde849b427f92a5264c0dba635f"
+    },
+    {
+      "file": "industry-telecom-media-detail.webp",
+      "origin": "Industry detail: telecom-media",
+      "bytes": 37654,
+      "sha256": "55025249d8c325bf7ca2cc4a3f03f7b4eb2e86f18fe7b4f400d3a7895f1eca44"
+    },
+    {
+      "file": "industry-printing-packaging-detail.webp",
+      "origin": "Industry detail: printing-packaging",
+      "bytes": 23646,
+      "sha256": "c90eb7cfb0121eddbb780078bb28c7b478b02a00bcff99ac1c28918e37bd0fef"
+    },
+    {
+      "file": "industry-security-risk-detail.webp",
+      "origin": "Industry detail: security-risk",
+      "bytes": 25106,
+      "sha256": "791e75e5a3d3902b59b14dee7d0ae03cfac2382b7905be47425978dc8c73756c"
+    }
+  ]
+}

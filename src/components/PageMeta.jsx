@@ -1,13 +1,16 @@
 import { useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
-import { insights, jobs, services } from '../data/siteData.js'
+import { insights, jobs, allServices, sectors } from '../data/siteData.js'
 
 const pageTitles = {
   '/': 'Recruitment & HR Solutions in Dubai',
   '/about': 'About',
   '/team': 'Our Team',
   '/services': 'HR & Recruitment Services',
-  '/sectors': 'Sectors',
+  '/sectors': 'Industries',
+  '/industries': 'Industries',
+  '/emiratization': 'Emiratization Recruitment',
+  '/saudization': 'Saudization Recruitment',
   '/jobs': 'Open Jobs',
   '/careers': 'Careers',
   '/insights': 'Insights',
@@ -21,15 +24,19 @@ function resolveTitle(pathname) {
   if (pageTitles[pathname]) return pageTitles[pathname]
 
   if (pathname.startsWith('/services/')) {
-    return services.find((service) => `/services/${service.slug}` === pathname)?.title
+    return allServices.find((service) => `/services/${service.slug}` === pathname)?.title || 'Page not found'
+  }
+
+  if (pathname.startsWith('/industries/')) {
+    return sectors.find((sector) => `/industries/${sector.slug}` === pathname)?.label || 'Page not found'
   }
 
   if (pathname.startsWith('/jobs/')) {
-    return jobs.find((job) => `/jobs/${job.slug}` === pathname)?.title
+    return jobs.find((job) => `/jobs/${job.slug}` === pathname)?.title || 'Page not found'
   }
 
   if (pathname.startsWith('/insights/')) {
-    return insights.find((insight) => `/insights/${insight.slug}` === pathname)?.title
+    return insights.find((insight) => `/insights/${insight.slug}` === pathname)?.title || 'Page not found'
   }
 
   return 'Page not found'

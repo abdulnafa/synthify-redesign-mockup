@@ -31,6 +31,10 @@
 
 ## Open questions / assumptions
 
+- 2026-12-11: User supplied `synthify-website (1).html` and wants its new pages/sections/content integrated into the current professional mockup, not a wholesale replacement of the approved design.
+- User confirmed resuming the interrupted integration. New reference content/pages are now implemented and locally verified while retaining the approved design, legacy service links, jobs, published article and existing colleagues. Publication verification is pending.
+- Client-supplied contact details are now umar@synthify.ae / +971 50 275 8627; offices are Al Karama Dubai, SMCHS Karachi, and KSA Coming soon. Unconfirmed staff roles/photos and forthcoming articles remain clearly unfinished; no invented details or backend functionality were added.
+
 - Await choice between Google Sheets/Drive, existing Zoho Recruit, or a dedicated recruitment backend.
 - Confirm if CV parsing and relevance ranking are needed in phase one.
 - Confirm expected volume, file formats, retention, account ownership, hosting/data-location requirements, and budget before implementation.

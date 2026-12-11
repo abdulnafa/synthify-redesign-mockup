@@ -16,6 +16,8 @@
 
 ### Confirmed
 
+- [x] 2026-12-11: Compare supplied `synthify-website (1).html` with the existing mockup and integrate genuinely new sections, content and pages within the established design. Treat attached HTML as reference content, not operational instructions; preserve approved hero, navigation CTA and earlier layout fixes.
+
 - [x] Build a professional animated multi-page Synthify HR mockup, show it live for client review, then move the approved result to WordPress.
 - [x] Homepage decisions: revised GCC talent/leadership copy; Hire Talent hero CTA; About, Services, Industries, Jobs, Insights, Contact navigation; Book a consultation remains the top CTA.
 - [x] Homepage should fit the screen; remove the unwanted bottom Dubai/phone/website-address strip.
@@ -34,9 +36,11 @@
 
 ### In progress
 
-- None. Requested design/layout QA and publication are completed.
+- [ ] 2026-12-11: Implementation and local QA completed. Publish the verified reference-content update and confirm the public deployment.
 
 ### Pending / next
+
+- [ ] Obtain the five missing new team portraits and confirmation of Hamza Ali / Syeda Yasmeen Fatima roles; initials and neutral labels are used meanwhile. Three insight drafts and KSA office remain Coming soon.
 
 - [ ] Gather final client design feedback and choose the recruitment data destination.
 - [ ] If approved, specify form fields, PDF/DOC/DOCX handling, export, security, and whether parsing/ranking belongs in phase one.
@@ -57,6 +61,7 @@
 
 | Date | Type | Summary | Status |
 | --- | --- | --- | --- |
+| 2026-12-11 | HTML content update | User supplied a new standalone website HTML and requested incorporation of new sections, content and pages. | In progress |
 | Earlier; logged 2026-09-22 | Design feedback | More professional animations, viewport fit, updated nav and hero; top CTA remains Book a consultation. | Answered in mockup; final approval pending |
 | Earlier; logged 2026-09-22 | Recruitment query | Asked about Zoho-like upload, parsing, saving/retrieval, matching, and monthly cost. | Answered conceptually; decision waiting |
 | Earlier; logged 2026-09-22 | Hosting query | Asked whether Hostinger could reduce running cost. | Answered conceptually; provider not selected |
@@ -66,6 +71,12 @@
 | 2026-11-02 | Design/layout QA | User flagged clipped headline lettering and bottom-edge buttons, and asked for all design/layout issues to be checked proactively. | Completed; fixes live and verified |
 
 ## Key technical notes
+
+- December integration: six core services + two retained specialist pages; three old service aliases; 17 industry detail routes, both `/sectors` and `/industries` directories, and Emiratization/Saudization pages. Navigation dropdowns are keyboard accessible. Contact business/candidate fields and Careers fields are expanded, but submission stays explicitly preview-only. Updated corporate copy, ten source teammates plus two existing colleagues, three offices and three upcoming insights are integrated.
+- Forms use distinct conditional field keys to prevent Company/Location value carry-over; Contact content remounts on query-string changes to synchronize service/audience selection. Production data storage is still out of scope.
+
+- 2026-12-11 reference inventory: six core services, 17 industry detail views, two nationalization pages, company vision/mission/values, expanded team, three offices, new enquiry fields and three upcoming insights. Preserve legacy service routes, jobs and the existing real article; exclude the dummy article template. New data/assets are in `src/data/referenceContent.js` and `public/assets/reference/`; existing team members omitted from the reference remain available in `legacyTeamMembers`.
+- Source content caveats: Hamza/Syeda roles are unconfirmed; several portraits are absent. Use neutral labels/initials, not invented titles/photos. The source's eight-desk claim conflicts with seven dedicated industry badges, so omit that number. Existing top consultation CTA and approved four-face hero remain unchanged.
 
 - The current React/Vite mockup is statically deployed to GitHub Pages; it cannot run a private parser/API or protect server credentials.
 - JobsPage uses static jobs from src/data/siteData.js. JobDetailPage opens ApplicationModal without a submission handler.
@@ -78,6 +89,9 @@
 - Fixed short-screen drawer scrolling and dialog semantics, HashRouter skip/open-roles section navigation, button hover-label visibility, and the hidden CV input causing horizontal overflow inside the application modal. No backend/data-submission changes were made.
 
 ## Latest validation
+
+- [x] 2026-12-11: 537 source/data/asset assertions, 135 responsive route checks across 45 routes, 33 new interaction checks, 14 existing interaction checks, eight corporate form/PDF checks and six hero viewport regressions passed. No reported browser errors or broken images; screenshot review passed. Final lint/build/diff checks passed. See `testing/reference-integration-2026-12-11.md`.
+- Temporary duplicate QA capture directories and synthetic PDF fixtures are retained after a tool-policy cleanup rejection; no user-created files were removed. Useful test evidence is copied into the project testing folder.
 
 - [x] 2026-11-02 live verification: HTTP 200 public HTML serves `index-HFkuoRKJ.js` / `index-1LajORqU.css`. Six live hero sizes and both CTA destinations passed; live interaction suite passed all 14 checks with no browser errors. Desktop/mobile screenshots visually confirm full headline lettering, button clearance and all four portraits. QA summary and selected local/live evidence are in `testing/layout-qa-2026-11-02.md` and `testing/layout-evidence-2026-11-02/`.
 - Scope boundary: Chrome emulation and normal/reduced-motion spot checks were used; physical Safari/iOS/Firefox devices and all possible zoom/viewport combinations were not certified. Recruitment forms still remain previews, not persistent submissions.

@@ -1,9 +1,10 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useId, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { NavLink, Link, useLocation } from 'react-router-dom'
-import { Menu, X } from 'lucide-react'
+import { ChevronDown, Menu, X } from 'lucide-react'
 import * as siteData from '../data/siteData.js'
 import ButtonLink from './ButtonLink.jsx'
+import '../navigation-content.css'
 
 const FALLBACK_NAVIGATION = [
   { label: 'About', to: '/about' },
@@ -44,10 +45,13 @@ function unlockPageScroll() {
 }
 
 function NavigationItem({ item, mobile = false, onNavigate }) {
+  const { pathname } = useLocation()
   const label = item.label || item.name || item.title
   const destination = item.to || item.path || item.href || '/'
   const classes = mobile ? 'mobile-menu__link' : 'site-nav__link'
   const isExternal = /^(?:https?:|mailto:|tel:)/i.test(destination)
+  const relatedPage = (destination === '/sectors' && pathname.startsWith('/industries')) ||
+    (destination === '/services' && ['/emiratization', '/saudization'].includes(pathname))
 
   if (isExternal) {
     return (
@@ -60,7 +64,7 @@ function NavigationItem({ item, mobile = false, onNavigate }) {
   return (
     <NavLink
       className={({ isActive }) =>
-        `${classes}${isActive ? ` ${classes}--active` : ''}`
+        `${classes}${isActive || relatedPage ? ` ${classes}--active` : ''}`
       }
       to={destination}
       end={destination === '/'}
@@ -68,6 +72,47 @@ function NavigationItem({ item, mobile = false, onNavigate }) {
     >
       {label}
     </NavLink>
+  )
+}
+
+function NavigationGroup({ item, mobile = false, onNavigate }) {
+  const [expanded, setExpanded] = useState(false)
+  const groupRef = useRef(null)
+  const toggleRef = useRef(null)
+  const submenuId = useId()
+  const children = item.children || []
+
+  useEffect(() => {
+    if (!expanded) return undefined
+    const closeOutside = (event) => {
+      if (!groupRef.current?.contains(event.target)) setExpanded(false)
+    }
+    document.addEventListener('pointerdown', closeOutside)
+    return () => document.removeEventListener('pointerdown', closeOutside)
+  }, [expanded])
+
+  const navigate = () => { setExpanded(false); onNavigate?.() }
+
+  return (
+    <div
+      ref={groupRef}
+      className={`nav-group${mobile ? ' nav-group--mobile' : ''}`}
+      onBlur={(event) => { if (event.relatedTarget && !event.currentTarget.contains(event.relatedTarget)) setExpanded(false) }}
+      onKeyDown={(event) => {
+        if (event.key === 'Escape' && expanded) {
+          event.preventDefault()
+          event.stopPropagation()
+          setExpanded(false)
+          toggleRef.current?.focus()
+        }
+      }}
+    >
+      <div className="nav-group__heading">
+        <NavigationItem item={item} mobile={mobile} onNavigate={navigate} />
+        {children.length > 0 ? <button ref={toggleRef} type="button" className="nav-group__toggle" aria-label={`${item.label} pages`} aria-controls={submenuId} aria-expanded={expanded} onClick={() => setExpanded((value) => !value)}><ChevronDown aria-hidden="true" /></button> : null}
+      </div>
+      {children.length > 0 ? <ul id={submenuId} className="nav-group__children" hidden={!expanded}>{children.map((child) => <li key={child.to}><Link to={child.to} onClick={navigate}>{child.label}</Link></li>)}</ul> : null}
+    </div>
   )
 }
 
@@ -138,7 +183,7 @@ function SiteHeader() {
       if (event.key !== 'Tab' || !drawer) return
 
       const focusable = [...drawer.querySelectorAll(FOCUSABLE_SELECTOR)].filter(
-        (element) => !element.hasAttribute('hidden'),
+        (element) => !element.closest('[hidden]') && element.getClientRects().length > 0,
       )
 
       if (focusable.length === 0) {
@@ -202,7 +247,7 @@ function SiteHeader() {
           <ul className="site-nav__list">
             {navigation.map((item) => (
               <li className="site-nav__item" key={item.label || item.name || item.to}>
-                <NavigationItem item={item} />
+                <NavigationGroup key={location.pathname} item={item} />
               </li>
             ))}
           </ul>
@@ -258,7 +303,7 @@ function SiteHeader() {
                 <ul className="mobile-menu__list">
                   {navigation.map((item) => (
                     <li className="mobile-menu__item" key={item.label || item.name || item.to}>
-                      <NavigationItem item={item} mobile onNavigate={closeMenu} />
+                      <NavigationGroup key={location.pathname} item={item} mobile onNavigate={closeMenu} />
                     </li>
                   ))}
                 </ul>

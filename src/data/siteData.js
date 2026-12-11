@@ -1,3 +1,12 @@
+import {
+  referenceServices,
+  referenceServiceDetails,
+  referenceSectors,
+  referenceTeamMembers,
+} from './referenceContent.js'
+
+export { companyContent, whySynthify, offices, upcomingInsights } from './referenceContent.js'
+
 export const brand = {
   name: 'Synthify HR Solutions',
   tagline: 'The People · The Power · The Passion',
@@ -12,17 +21,17 @@ export const headerCta = {
 
 export const contactInfo = {
   location: 'Dubai, UAE',
-  address: 'Business Bay, Dubai, UAE',
-  email: 'info@synthify.ae',
-  emailHref: 'mailto:info@synthify.ae',
-  phone: '+971 56 196 2029',
-  phoneHref: 'tel:+971561962029',
+  address: 'Al Karama, Dubai, UAE',
+  email: 'umar@synthify.ae',
+  emailHref: 'mailto:umar@synthify.ae',
+  phone: '+971 50 275 8627',
+  phoneHref: 'tel:+971502758627',
   hours: 'Mon – Fri: 9:00 am – 6:00 pm',
   weekendHours: 'Closed on weekends',
   mapUrl:
-    'https://maps.google.com/maps?iwloc=near&output=embed&q=Business+Bay%2C+Dubai&t=m&z=13',
+    'https://maps.google.com/maps?iwloc=near&output=embed&q=Al+Karama%2C+Dubai&t=m&z=13',
   linkedin: 'https://www.linkedin.com/company/synthify-hr-solutions',
-  instagram: 'https://www.instagram.com/synthifyhrsolutions/',
+  instagram: 'https://www.instagram.com/synthifyconsultancy',
 }
 
 export const navigation = [
@@ -35,29 +44,18 @@ export const navigation = [
     label: 'Services',
     to: '/services',
     children: [
-      { label: 'Bulk Recruitment', to: '/services/bulk-recruitment' },
-      {
-        label: 'Employee Training & Development',
-        to: '/services/employee-training-developments',
-      },
-      {
-        label: 'HR Consulting & OD Solutions',
-        to: '/services/hr-consulting-od-solutions',
-      },
-      { label: 'Payroll Solutions', to: '/services/payroll-solutions' },
-      {
-        label: 'Recruitment & Executive Search',
-        to: '/services/recruitment-executive-search',
-      },
+      ...referenceServices.map((service) => ({ label: service.title, to: `/services/${service.slug}` })),
+      { label: 'Emiratization', to: '/emiratization' },
+      { label: 'Saudization', to: '/saudization' },
     ],
   },
   { label: 'Industries', to: '/sectors' },
-  { label: 'Jobs', to: '/jobs' },
+  { label: 'Jobs', to: '/jobs', children: [{ label: 'Register your CV', to: '/careers' }] },
   { label: 'Insights', to: '/insights' },
   { label: 'Contact', to: '/contact' },
 ]
 
-export const services = [
+const previousServices = [
   {
     slug: 'bulk-recruitment',
     title: 'Bulk Recruitment',
@@ -95,7 +93,16 @@ export const services = [
   },
 ]
 
-export const serviceDetails = {
+export const services = referenceServices
+export const legacyServices = previousServices.filter((service) => ['bulk-recruitment', 'payroll-solutions'].includes(service.slug))
+export const allServices = [...services, ...legacyServices]
+export const serviceAliases = {
+  'employee-training-developments': 'training',
+  'hr-consulting-od-solutions': 'hr-advisory',
+  'recruitment-executive-search': 'executive-search',
+}
+
+const previousServiceDetails = {
   'bulk-recruitment': {
     title: 'Bulk Recruitment',
     lede:
@@ -239,7 +246,12 @@ export const serviceDetails = {
   },
 }
 
-export const sectors = [
+export const serviceDetails = { ...previousServiceDetails, ...referenceServiceDetails }
+
+export const sectors = referenceSectors
+
+// Retain original directory data for compatibility and future client review.
+export const legacySectors = [
   {
     slug: 'oil-gas',
     label: 'Oil & Gas',
@@ -319,7 +331,7 @@ export const sectors = [
   },
 ]
 
-export const teamMembers = [
+const previousTeamMembers = [
   {
     name: 'Shahbaz Ahmed',
     title: 'CEO & HR Consultant',
@@ -344,6 +356,9 @@ export const teamMembers = [
     email: 'warda.bilal@synthify.ae',
   },
 ]
+
+export const teamMembers = referenceTeamMembers
+export const legacyTeamMembers = previousTeamMembers.filter((member) => !teamMembers.some((current) => current.name === member.name))
 
 const standardApplication = {
   email: contactInfo.email,
@@ -510,19 +525,19 @@ export const faqs = [
     id: 'what-synthify-does',
     question: 'What does Synthify do?',
     answer:
-      'Synthify is a Dubai-based recruitment and HR consultancy. Its live service portfolio covers bulk recruitment, employee training and development, HR consulting and organisational development, payroll solutions, and recruitment and executive search.',
+      'Synthify is a Dubai-based recruitment and HR consultancy. Its core services cover recruitment and talent acquisition, executive search, HR consultancy and advisory, training and development, nationalization, and HR outsourcing and BPO. Bulk recruitment and payroll support remain available within this wider offering.',
   },
   {
     id: 'sectors-served',
     question: 'Which sectors does Synthify support?',
     answer:
-      'Synthify works across oil and gas, petrochemicals, construction, marine, automotive, banking and capital markets, power and utilities, infrastructure, hospitality, manufacturing, and information technology.',
+      'Synthify supports 17 industries across the UAE and GCC, including technology, construction, real estate, energy, financial services, healthcare, manufacturing, professional services, insurance, hospitality, logistics, retail, FinTech, government and education, telecom and media, printing and packaging, and security and risk.',
   },
   {
     id: 'where-based',
     question: 'Where is Synthify based?',
     answer:
-      'Synthify is based in Business Bay, Dubai, UAE, and its work is informed by the talent market, culture and employment context of the wider GCC.',
+      'Synthify is based in Al Karama, Dubai, UAE, with an office in SMCHS, Karachi, Pakistan. A KSA office is coming soon. Its recruitment and HR work serves the UAE and wider GCC.',
   },
   {
     id: 'recruitment-process',
@@ -608,7 +623,7 @@ export const privacySections = [
   {
     title: '5. Your Rights',
     paragraphs: [
-      'Depending on location, a person may have the right to access the personal data held about them, request corrections or updates, request deletion, or withdraw consent for marketing communications. Requests can be sent to info@synthify.ae.',
+      'Depending on location, a person may have the right to access the personal data held about them, request corrections or updates, request deletion, or withdraw consent for marketing communications. Requests can be sent to umar@synthify.ae.',
     ],
   },
   {
@@ -638,7 +653,7 @@ export const privacySections = [
   {
     title: '10. Contact',
     paragraphs: [
-      'Questions about this policy or the way personal data is handled can be sent to info@synthify.ae.',
+      'Questions about this policy or the way personal data is handled can be sent to umar@synthify.ae.',
     ],
   },
 ]
@@ -715,7 +730,7 @@ export const termsSections = [
   {
     title: '11. Contact',
     paragraphs: [
-      'Questions about these Terms & Conditions can be sent to info@synthify.ae.',
+      'Questions about these Terms & Conditions can be sent to umar@synthify.ae.',
     ],
   },
 ]
@@ -738,7 +753,7 @@ export const footerGroups = [
     title: 'Solutions',
     links: [
       { label: 'Services', to: '/services' },
-      { label: 'Sectors', to: '/sectors' },
+      { label: 'Industries', to: '/sectors' },
       { label: 'Jobs', to: '/jobs' },
       { label: 'Careers', to: '/careers' },
     ],

@@ -1,0 +1,193 @@
+{
+  "base": "http://127.0.0.1:5173/",
+  "date": "2026-12-11T14:04:11.258Z",
+  "checks": [
+    {
+      "name": "Home identity, meaningful content and no error overlay",
+      "passed": true,
+      "evidence": {
+        "url": "http://127.0.0.1:5173/#/",
+        "title": "Recruitment & HR Solutions in Dubai | Synthify HR Solutions",
+        "heading": "The right people move business forward.",
+        "overlay": false
+      }
+    },
+    {
+      "name": "Desktop Services disclosure exposes eight links within viewport",
+      "passed": true,
+      "evidence": {
+        "expanded": "true",
+        "hidden": false,
+        "links": 8,
+        "right": 739.859375,
+        "width": 1280
+      }
+    },
+    {
+      "name": "Desktop Tab enters first service link",
+      "passed": true
+    },
+    {
+      "name": "Desktop Escape closes submenu and returns focus to toggle",
+      "passed": true
+    },
+    {
+      "name": "Collapsed desktop submenu links are excluded from keyboard order",
+      "passed": true
+    },
+    {
+      "name": "Click outside closes desktop disclosure",
+      "passed": true
+    },
+    {
+      "name": "Jobs submenu navigates to careers",
+      "passed": true
+    },
+    {
+      "name": "Mobile drawer opens with focus and scroll lock",
+      "passed": true
+    },
+    {
+      "name": "Mobile Shift+Tab wraps to visible consultation CTA",
+      "passed": true
+    },
+    {
+      "name": "Mobile Tab wraps back to drawer close",
+      "passed": true
+    },
+    {
+      "name": "Mobile expanded submenu is keyboard reachable",
+      "passed": true
+    },
+    {
+      "name": "First Escape closes mobile submenu, not drawer, and restores toggle",
+      "passed": true
+    },
+    {
+      "name": "Collapsed mobile submenu links are excluded from keyboard order",
+      "passed": true
+    },
+    {
+      "name": "Second Escape closes drawer, unlocks page and restores opener",
+      "passed": true
+    },
+    {
+      "name": "Expanded landscape menu scroll reaches final nationalization link",
+      "passed": true,
+      "evidence": {
+        "top": 172.078125,
+        "bottom": 218.375,
+        "height": 390,
+        "scroll": 376,
+        "overflow": false
+      }
+    },
+    {
+      "name": "Mobile nationalization link navigates and closes drawer",
+      "passed": true
+    },
+    {
+      "name": "Industry directory starts with seventeen linked industries",
+      "passed": true
+    },
+    {
+      "name": "Dedicated recruiter filter shows seven matching industries",
+      "passed": true,
+      "evidence": {
+        "count": 7,
+        "badges": 7,
+        "status": "7 industries",
+        "pressed": "true"
+      }
+    },
+    {
+      "name": "All industries resets the list to seventeen",
+      "passed": true
+    },
+    {
+      "name": "Industry card opens its detail and activates Industries navigation",
+      "passed": true
+    },
+    {
+      "name": "Industry detail cross-link opens Recruitment service",
+      "passed": true
+    },
+    {
+      "name": "Legacy employee-training-developments redirects to training",
+      "passed": true,
+      "evidence": {
+        "heading": "Training & Development"
+      }
+    },
+    {
+      "name": "Legacy hr-consulting-od-solutions redirects to hr-advisory",
+      "passed": true,
+      "evidence": {
+        "heading": "HR Consultancy & Advisory"
+      }
+    },
+    {
+      "name": "Legacy recruitment-executive-search redirects to executive-search",
+      "passed": true,
+      "evidence": {
+        "heading": "Executive Search"
+      }
+    },
+    {
+      "name": "Nationalization service opens Emiratization specialist page",
+      "passed": true
+    },
+    {
+      "name": "Emiratization cross-link opens Saudization specialist page",
+      "passed": true
+    },
+    {
+      "name": "Business form has six service choices and preview disclosure",
+      "passed": true
+    },
+    {
+      "name": "Job enquiry shows candidate-specific fields and seventeen industries",
+      "passed": true,
+      "evidence": {
+        "industryChoices": 18,
+        "hasCompany": false,
+        "locationValue": "",
+        "hasProfile": true,
+        "hasExperience": true
+      }
+    },
+    {
+      "name": "Switching audience does not copy company into candidate location",
+      "passed": true,
+      "evidence": {
+        "industryChoices": 18,
+        "hasCompany": false,
+        "locationValue": "",
+        "hasProfile": true,
+        "hasExperience": true
+      }
+    },
+    {
+      "name": "Service query preselects the intended business service",
+      "passed": true
+    },
+    {
+      "name": "Candidate deep link opens job enquiry fields",
+      "passed": true
+    },
+    {
+      "name": "New content/navigation internal links resolve to known routes",
+      "passed": true,
+      "evidence": {
+        "checked": 41,
+        "unknown": []
+      }
+    },
+    {
+      "name": "No browser exceptions or relevant error logs",
+      "passed": true,
+      "evidence": []
+    }
+  ],
+  "passed": true
+}

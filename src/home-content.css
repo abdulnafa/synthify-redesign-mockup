@@ -1,0 +1,58 @@
+/* Reference additions inherit the approved Synthify palette and type system. */
+.home-introduction,
+.home-reasons,
+.home-nationalization,
+.home-upcoming { padding-block: clamp(64px, 7vw, 112px); }
+.home-introduction { background: var(--white); }
+.home-introduction__grid,
+.home-nationalization__grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 7vw, 100px); align-items: start; }
+.home-introduction h2,
+.home-content-heading h2,
+.home-nationalization h2,
+.home-insurehire h2 { font-size: clamp(2rem, 3.5vw, 3.8rem); line-height: 1.1; letter-spacing: -.045em; overflow-wrap: break-word; }
+.home-introduction p,
+.home-nationalization p,
+.home-insurehire p { max-width: 62ch; font-size: clamp(16px, 1.25vw, 19px); line-height: 1.7; }
+.home-introduction p + p { margin-top: 18px; }
+.home-introduction .button,
+.home-nationalization .button { margin-top: 28px; }
+.home-expertise-list { display: grid; gap: 12px; margin: 28px 0 0; padding: 0; list-style: none; }
+.home-expertise-list li { padding: 12px 0 12px 18px; border-left: 3px solid var(--blue); }
+.home-content-heading { display: flex; align-items: end; justify-content: space-between; gap: 28px; margin-bottom: 42px; }
+.home-content-heading p { max-width: 42ch; }
+.home-reasons { background: var(--mist); }
+.home-reasons__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px; }
+.home-reasons__grid article { border-top: 2px solid var(--blue); padding-top: 24px; }
+.home-reasons h3,
+.home-upcoming h3 { font-size: clamp(20px, 1.6vw, 26px); letter-spacing: -.025em; line-height: 1.3; margin-bottom: 12px; }
+.home-reasons p,
+.home-upcoming p { line-height: 1.7; }
+.home-nationalization { background: var(--paper); }
+.home-nationalization h2 { margin-bottom: 24px; }
+.home-nationalization__markets { display: grid; gap: 24px; }
+.home-nationalization__markets > a { display: block; background: var(--white); border-left: 4px solid var(--blue); padding: clamp(24px, 3vw, 40px); transition: background-color 180ms ease; }
+.home-nationalization__markets > a:hover { background: var(--mist); }
+.home-nationalization__markets > a > span:first-child { color: var(--muted); font-size: 14px; }
+.home-nationalization__markets h3 { font-size: clamp(26px, 2.4vw, 36px); line-height: 1.2; margin-block: 12px; letter-spacing: -.03em; }
+.home-market-link { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 24px; font-size: 14px; font-weight: 700; }
+.home-market-link svg { flex-shrink: 0; width: 20px; }
+.home-insurehire { padding-block: clamp(56px, 6vw, 90px); background: var(--navy-mid); color: var(--white); }
+.home-insurehire__grid { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 50px; }
+.home-insurehire h2 { color: var(--white); margin-top: 14px; }
+.home-insurehire p { color: #d7e5eb; margin-bottom: 28px; }
+.home-insurehire__identity > span { color: var(--blue-light); font-size: 15px; }
+.home-upcoming { background: var(--white); }
+.home-upcoming__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
+.home-upcoming__grid article { padding-top: 24px; border-top: 1px solid var(--border-strong); }
+.home-upcoming__grid article > span { display: inline-block; color: var(--muted); font-size: 13px; margin-bottom: 18px; }
+@media (max-width: 980px) {
+  .home-introduction__grid, .home-nationalization__grid { grid-template-columns: 1fr; }
+  .home-reasons__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .home-nationalization__markets { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .home-insurehire__grid { gap: 32px; }
+}
+@media (max-width: 720px) {
+  .home-content-heading { align-items: start; flex-direction: column; }
+  .home-reasons__grid, .home-nationalization__markets, .home-insurehire__grid, .home-upcoming__grid { grid-template-columns: 1fr; }
+  .home-insurehire .button { max-width: 100%; gap: 16px; padding-inline: 20px; }
+}

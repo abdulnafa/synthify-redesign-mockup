@@ -1,0 +1,40 @@
+{
+  "results": [
+    {
+      "name": "Service enquiry link preselects requested service",
+      "passed": true
+    },
+    {
+      "name": "Job enquiries exposes candidate fields and removes company field",
+      "passed": true
+    },
+    {
+      "name": "Candidate submission is explicitly not sent or saved",
+      "passed": true,
+      "detail": "Your profile preview is ready.This mockup has not sent or saved your information. The final form will connect to the approved recruitment workflow.Back to the form"
+    },
+    {
+      "name": "Business enquiry restores company/service fields",
+      "passed": true
+    },
+    {
+      "name": "Employer submission remains preview only",
+      "passed": true
+    },
+    {
+      "name": "Oversized PDF shows 2MB error and retains form",
+      "passed": true
+    },
+    {
+      "name": "Valid-size PDF reaches explicit preview-only confirmation",
+      "passed": true,
+      "detail": "Your profile preview is ready.This mockup has not sent or stored your details or CV. The final form will connect to the approved recruitment workflow.Back to the form"
+    },
+    {
+      "name": "No browser errors",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "errors": []
+}

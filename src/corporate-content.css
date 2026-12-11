@@ -1,0 +1,91 @@
+/* Reference content integrated with the established Synthify visual system. */
+.corporate-heading {
+  color: var(--navy);
+  font-size: clamp(2.1rem, 4.1vw, 4.6rem);
+  font-weight: 650;
+  letter-spacing: -0.045em;
+  line-height: 1.08;
+  overflow-wrap: break-word;
+}
+
+.corporate-story { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: clamp(32px, 7vw, 110px); align-items: start; }
+.corporate-story p, .corporate-careers-intro > p { max-width: 65ch; line-height: 1.7; }
+.corporate-story__detail { margin-top: 20px; }
+.corporate-story .corporate-lead { margin-bottom: 20px; color: var(--navy); font-size: clamp(20px, 2vw, 28px); line-height: 1.5; }
+.corporate-principles { display: grid; gap: 14px; padding: 0; margin: 28px 0 0; list-style: none; }
+.corporate-principles li { padding-left: 20px; border-left: 3px solid var(--blue-bright); color: var(--navy); }
+.corporate-purpose { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-block: clamp(64px, 8vw, 120px); background: var(--navy); color: var(--white); }
+.corporate-purpose article { padding: clamp(28px, 4vw, 64px); }
+.corporate-purpose article + article { border-left: 1px solid rgb(255 255 255 / 22%); }
+.corporate-purpose h2 { color: var(--blue-light); font-size: clamp(28px, 3vw, 42px); letter-spacing: -0.035em; }
+.corporate-purpose p { margin-top: 22px; color: rgb(255 255 255 / 85%); font-size: clamp(18px, 1.65vw, 23px); line-height: 1.65; }
+.corporate-values article { padding-block: 25px; border-bottom: 1px solid var(--border); }
+.corporate-values article:first-child { padding-top: 0; }
+.corporate-values h3 { font-size: 23px; letter-spacing: -0.025em; }
+.corporate-values p { margin-top: 8px; }
+.corporate-section-head { display: flex; align-items: end; justify-content: space-between; gap: 28px; margin-bottom: 48px; }
+.corporate-section-head > div { min-width: 0; max-width: 850px; }
+.corporate-section-head p { max-width: 62ch; margin-top: 18px; }
+.corporate-section-head > a { flex-shrink: 0; }
+.corporate-people { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 54px 32px; }
+.corporate-people--founders { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; }
+.corporate-person { min-width: 0; }
+.corporate-portrait { display: block; width: 100%; height: auto; aspect-ratio: 4 / 4.4; object-fit: cover; object-position: 50% 15%; background: var(--mist); }
+.corporate-portrait--initials { display: grid; place-items: center; background: var(--navy-mid); color: var(--blue-light); }
+.corporate-portrait--initials span { font-size: clamp(48px, 7vw, 100px); font-weight: 500; letter-spacing: -0.05em; }
+.corporate-person > div:last-child { padding-top: 22px; }
+.corporate-person h3 { color: var(--navy); font-size: clamp(22px, 2.2vw, 29px); letter-spacing: -0.035em; line-height: 1.2; overflow-wrap: break-word; }
+.corporate-person__role { margin-top: 8px; color: var(--muted); font-size: 15px; line-height: 1.5; }
+.corporate-person__bio { max-width: 55ch; margin-top: 18px; line-height: 1.65; }
+.corporate-person__email { display: inline-flex; align-items: center; gap: 9px; margin-top: 18px; color: var(--blue); font-size: 14px; font-weight: 650; }
+.corporate-person__email svg { width: 17px; flex: 0 0 17px; }
+.corporate-contact .contact-hero__copy ul a { overflow-wrap: anywhere; }
+.corporate-contact .corporate-contact__coverage { font-size: 16px; }
+.corporate-contact__social { display: flex; flex-wrap: wrap; gap: 20px; margin-top: 20px; color: var(--blue-light); font-weight: 650; }
+.corporate-form { min-width: 0; }
+.corporate-form .form-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 0; }
+.corporate-form label { min-width: 0; }
+.corporate-form input, .corporate-form select, .corporate-form textarea { min-width: 0; max-width: 100%; }
+.corporate-form__intro { margin-bottom: 28px; }
+.corporate-form__intro h2 { color: var(--navy); font-size: clamp(24px, 2.3vw, 32px); letter-spacing: -0.035em; line-height: 1.2; }
+.corporate-form__intro p { margin-top: 12px; font-size: 15px; line-height: 1.65; }
+.corporate-field-note { font-size: 12px; font-weight: 400; line-height: 1.5; }
+.corporate-field-note a, .corporate-form .checkbox-field a { text-decoration: underline; text-underline-offset: 3px; }
+.corporate-preview-note { margin: 0 0 22px; padding-left: 12px; border-left: 2px solid var(--blue); color: var(--muted); font-size: 12px; line-height: 1.6; }
+.corporate-form__error { margin-bottom: 20px; color: #a52828; font-size: 14px; }
+.corporate-careers-intro > p { margin-top: 24px; }
+.corporate-offices { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px; }
+.corporate-offices article { padding: 32px 0; border-top: 1px solid var(--border-strong); min-width: 0; }
+.corporate-offices svg { width: 26px; color: var(--blue); margin-bottom: 20px; }
+.corporate-offices h3 { font-size: 28px; color: var(--navy); }
+.corporate-offices p { max-width: 30ch; margin-top: 12px; overflow-wrap: break-word; }
+.corporate-status { display: inline-block; padding: 6px 10px; background: var(--mist); color: var(--navy); font-size: 12px; font-weight: 650; }
+.corporate-offices .corporate-status { margin-top: 15px; }
+.corporate-upcoming { margin-bottom: 90px; }
+.corporate-insights { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px; }
+.corporate-insights article { padding-top: 24px; border-top: 2px solid var(--blue); min-width: 0; }
+.corporate-insights .corporate-insights__category { margin-top: 25px; color: var(--muted); font-size: 13px; }
+.corporate-insights h3 { margin-top: 8px; font-size: clamp(24px, 2.4vw, 34px); line-height: 1.2; letter-spacing: -0.035em; overflow-wrap: break-word; }
+.corporate-insights article > p:last-child { margin-top: 20px; line-height: 1.65; }
+
+@media (max-width: 980px) {
+  .corporate-story { grid-template-columns: 1fr; gap: 32px; }
+  .corporate-people { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .corporate-section-head { align-items: start; flex-direction: column; }
+  .corporate-insights { gap: 24px; }
+}
+
+@media (max-width: 720px) {
+  .corporate-heading { font-size: clamp(2rem, 9vw, 3.4rem); }
+  .corporate-purpose, .corporate-people, .corporate-people--founders, .corporate-offices, .corporate-insights, .corporate-form .form-grid { grid-template-columns: minmax(0, 1fr); }
+  .corporate-purpose article + article { border-left: 0; border-top: 1px solid rgb(255 255 255 / 22%); }
+  .corporate-purpose p { font-size: 18px; }
+  .corporate-people { gap: 40px; }
+  .corporate-portrait { aspect-ratio: 4 / 4.2; }
+  .corporate-portrait--initials { aspect-ratio: 4 / 3; }
+  .corporate-section-head { margin-bottom: 32px; }
+  .corporate-offices { gap: 0; }
+  .corporate-insights { gap: 36px; }
+  .corporate-upcoming { margin-bottom: 64px; }
+  .corporate-form .button { max-width: 100%; gap: 16px; }
+}

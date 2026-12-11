@@ -8,14 +8,18 @@ import {
   serviceDetails,
   services,
   teamMembers,
+  companyContent,
+  whySynthify,
+  upcomingInsights,
 } from '../data/siteData.js'
 import ButtonLink from '../components/ButtonLink.jsx'
+import '../home-content.css'
 
 const recruitmentSteps = [
-  { title: 'Understand', description: 'We align on the brief, culture and outcome.' },
-  { title: 'Search', description: 'We reach relevant local and global talent.' },
-  { title: 'Assess', description: 'Every shortlist is considered with human judgement.' },
-  { title: 'Support', description: 'We stay close through offer and onboarding.' },
+  { title: 'Understand', description: 'We clarify your objectives, role requirements, culture and success measures.' },
+  { title: 'Source', description: 'Your recruiter maps the market and engages the right candidates.' },
+  { title: 'Assess', description: 'We screen, interview and present candidates who fit the brief.' },
+  { title: 'Deliver', description: 'We support offer and onboarding, and stay in touch after the hire.' },
 ]
 
 const easeOut = [0.16, 1, 0.3, 1]
@@ -72,7 +76,7 @@ function HomePage() {
   )
   const activeServiceIndex = services.findIndex((service) => service.slug === activeService?.slug)
   const activeServiceDetail = activeService ? serviceDetails[activeService.slug] : null
-  const featuredTeam = teamMembers.slice(0, 4)
+  const featuredTeam = teamMembers.filter((member) => member.featured).slice(0, 4)
   const featuredInsight = insights[0]
   const serviceImage =
     activeServiceIndex === 0
@@ -137,11 +141,30 @@ function HomePage() {
         </div>
       </section>
 
+      <section className="home-introduction" aria-labelledby="introduction-heading">
+        <div className="container home-introduction__grid">
+          <div>
+            <h2 id="introduction-heading">Talent, advisory and workforce solutions.</h2>
+            <ButtonLink to="/about" variant="text">About Synthify</ButtonLink>
+          </div>
+          <div>
+            <p>{companyContent.intro}</p>
+            <p>We help organisations attract talent, strengthen workforce capability, improve HR functions and support business growth.</p>
+            <ul className="home-expertise-list">
+              <li>Recruitment and executive search</li>
+              <li>HR consultancy and training</li>
+              <li>Emiratization and Saudization expertise</li>
+              <li>HR outsourcing and BPO</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
       <section className="premium-services" id="services" aria-labelledby="services-heading">
         <div className="container premium-section-shell">
           <div className="premium-section-head premium-section-head--services">
             <ChapterLabel number="02">Services</ChapterLabel>
-            <h2 id="services-heading">Five ways<br />we help.</h2>
+            <h2 id="services-heading">Six ways<br />we help.</h2>
             <p>
               From workforce scale to leadership excellence, we deliver focused people solutions for
               organisations across the GCC.
@@ -252,6 +275,20 @@ function HomePage() {
         </div>
       </section>
 
+      <section className="home-reasons" aria-labelledby="reasons-heading">
+        <div className="container">
+          <div className="home-content-heading">
+            <h2 id="reasons-heading">Why choose Synthify?</h2>
+            <p>Regional understanding, specialist expertise and care for the people behind every brief.</p>
+          </div>
+          <div className="home-reasons__grid">
+            {whySynthify.map((reason) => (
+              <article key={reason.title}><h3>{reason.title}</h3><p>{reason.description}</p></article>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section className="premium-sectors" aria-labelledby="sectors-heading">
         <div className="container premium-section-shell">
           <div className="premium-section-head premium-section-head--sectors">
@@ -284,9 +321,30 @@ function HomePage() {
           </Motion.figure>
           <div className="premium-sectors__statement">
             <h3>GCC insight.<br />Human judgement.</h3>
-            <p>Regional context, cultural sensitivity and practical people expertise shape every recommendation.</p>
-            <ButtonLink to="/sectors" variant="text-light">Explore all sectors</ButtonLink>
+            <p>We serve {sectors.length} industries across the UAE and GCC, with dedicated recruiters in key sectors and specialist nationalization support.</p>
+            <ButtonLink to="/industries" variant="text-light">Explore all industries</ButtonLink>
           </div>
+        </div>
+      </section>
+
+      <section className="home-nationalization" aria-labelledby="nationalization-heading">
+        <div className="container home-nationalization__grid">
+          <div>
+            <h2 id="nationalization-heading">National talent.<br />Long-term opportunity.</h2>
+            <p>Dedicated specialists help you attract, place and retain national talent, from the first hire to long-term workforce planning.</p>
+            <ButtonLink to="/services/nationalization" variant="text">Explore nationalization</ButtonLink>
+          </div>
+          <div className="home-nationalization__markets">
+            <Link to="/emiratization"><span>United Arab Emirates</span><h3>Emiratization</h3><p>Emirati talent acquisition, role mapping and retention support.</p><span className="home-market-link">Explore Emiratization <ArrowRight aria-hidden="true" /></span></Link>
+            <Link to="/saudization"><span>Saudi Arabia</span><h3>Saudization</h3><p>Saudi national recruitment and workforce planning for KSA operations.</p><span className="home-market-link">Explore Saudization <ArrowRight aria-hidden="true" /></span></Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="home-insurehire" aria-labelledby="insurehire-heading">
+        <div className="container home-insurehire__grid">
+          <div className="home-insurehire__identity"><span>Specialist insurance recruitment</span><h2 id="insurehire-heading">Meet InsureHire.</h2></div>
+          <div><p>InsureHire connects insurance organisations across the GCC with specialist professionals and leadership talent through focused industry recruitment expertise.</p><ButtonLink href="https://insurehire.ae" target="_blank" variant="outline-light">Discover InsureHire</ButtonLink></div>
         </div>
       </section>
 
@@ -297,7 +355,7 @@ function HomePage() {
             <div className="premium-about__headline">
               <h2 id="about-heading">People who understand<br />people and business.</h2>
               <div>
-                <p>Our CIPD-certified HR professionals bring more than a decade of cross-sector experience across the GCC.</p>
+                <p>A Dubai-based team across recruitment, nationalization and HR, combining market knowledge with a personal approach.</p>
                 <ButtonLink to="/team" variant="text">Meet the team</ButtonLink>
               </div>
             </div>
@@ -315,12 +373,12 @@ function HomePage() {
               >
                 <Link to="/team" aria-label={`Meet ${member.name}`}>
                   <figure>
-                    <img src={member.image} alt="" />
+                    <img src={member.image} alt="" loading="lazy" style={{ objectPosition: member.imagePosition || 'center top' }} />
                     <span className="premium-team-card__index">{String(index + 1).padStart(2, '0')}</span>
                   </figure>
                   <div>
                     <h3>{member.name}</h3>
-                    <p>{member.title}</p>
+                    <p>{member.title || 'Team member'}</p>
                     <ArrowRight aria-hidden="true" />
                   </div>
                 </Link>
@@ -349,6 +407,15 @@ function HomePage() {
           </div>
         </section>
       ) : null}
+
+      <section className="home-upcoming" aria-labelledby="upcoming-heading">
+        <div className="container">
+          <div className="home-content-heading"><h2 id="upcoming-heading">Next in insights.</h2><ButtonLink to="/insights" variant="text">View insights</ButtonLink></div>
+          <div className="home-upcoming__grid">
+            {upcomingInsights.map((article) => <article key={article.title}><span>Coming soon</span><h3>{article.title}</h3><p>{article.excerpt}</p></article>)}
+          </div>
+        </div>
+      </section>
 
       <section className="premium-closing" aria-labelledby="closing-heading">
         <div className="premium-closing__lines" aria-hidden="true"><span /><span /><span /><span /></div>

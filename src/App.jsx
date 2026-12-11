@@ -1,5 +1,5 @@
 import { AnimatePresence, MotionConfig } from 'motion/react'
-import { Route, Routes, useLocation } from 'react-router-dom'
+import { Route, Routes, Navigate, useLocation } from 'react-router-dom'
 import SiteHeader from './components/SiteHeader.jsx'
 import SiteFooter from './components/SiteFooter.jsx'
 import ScrollToTop from './components/ScrollToTop.jsx'
@@ -12,6 +12,8 @@ import TeamPage from './pages/TeamPage.jsx'
 import ServicesPage from './pages/ServicesPage.jsx'
 import ServiceDetailPage from './pages/ServiceDetailPage.jsx'
 import SectorsPage from './pages/SectorsPage.jsx'
+import IndustryDetailPage from './pages/IndustryDetailPage.jsx'
+import NationalizationPage from './pages/NationalizationPage.jsx'
 import JobsPage from './pages/JobsPage.jsx'
 import JobDetailPage from './pages/JobDetailPage.jsx'
 import CareersPage from './pages/CareersPage.jsx'
@@ -21,7 +23,7 @@ import ContactPage from './pages/ContactPage.jsx'
 import FaqPage from './pages/FaqPage.jsx'
 import LegalPage from './pages/LegalPage.jsx'
 import NotFoundPage from './pages/NotFoundPage.jsx'
-import { privacySections, termsSections } from './data/siteData.js'
+import { privacySections, termsSections, serviceAliases } from './data/siteData.js'
 
 const DEFAULT_MOTION_TRANSITION = {
   duration: 0.65,
@@ -60,8 +62,13 @@ export default function App() {
                 <Route path="/about" element={<AboutPage />} />
                 <Route path="/team" element={<TeamPage />} />
                 <Route path="/services" element={<ServicesPage />} />
+                {Object.entries(serviceAliases).map(([oldSlug, newSlug]) => <Route key={oldSlug} path={`/services/${oldSlug}`} element={<Navigate to={`/services/${newSlug}`} replace />} />)}
                 <Route path="/services/:serviceSlug" element={<ServiceDetailPage />} />
                 <Route path="/sectors" element={<SectorsPage />} />
+                <Route path="/industries" element={<SectorsPage />} />
+                <Route path="/industries/:industrySlug" element={<IndustryDetailPage />} />
+                <Route path="/emiratization" element={<NationalizationPage market="uae" />} />
+                <Route path="/saudization" element={<NationalizationPage market="ksa" />} />
                 <Route path="/jobs" element={<JobsPage />} />
                 <Route path="/jobs/:jobSlug" element={<JobDetailPage />} />
                 <Route path="/careers" element={<CareersPage />} />

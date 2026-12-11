@@ -2,7 +2,8 @@ import { ArrowRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import ContactCTA from '../components/ContactCTA.jsx'
 import Reveal from '../components/motion/Reveal.jsx'
-import { services } from '../data/siteData.js'
+import { legacyServices, services } from '../data/siteData.js'
+import '../service-content.css'
 
 export default function ServicesPage() {
   return (
@@ -25,7 +26,7 @@ export default function ServicesPage() {
       <section className="section section--white">
         <div className="container">
           <Reveal as="div" className="section-heading section-heading--split">
-            <h2>Five services. One clear people strategy.</h2>
+            <h2>Six services. One clear people strategy.</h2>
             <p>Choose the support you need today, with room to bring services together as your organisation evolves.</p>
           </Reveal>
           <Reveal as="div" className="service-index" delay={0.08} amount={0.1}>
@@ -40,6 +41,17 @@ export default function ServicesPage() {
               </Link>
             ))}
           </Reveal>
+          <div className="service-additional">
+            <h3>Focused support for specific needs.</h3>
+            <p>Explore our high-volume hiring and payroll support in more detail.</p>
+            <div className="service-additional__links">
+              {legacyServices.map((service) => (
+                <Link className="text-link" key={service.slug} to={`/services/${service.slug}`}>
+                  {service.title} <ArrowRight aria-hidden="true" />
+                </Link>
+              ))}
+            </div>
+          </div>
         </div>
       </section>
 

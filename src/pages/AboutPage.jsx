@@ -1,43 +1,47 @@
 import { ArrowRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import ContactCTA from '../components/ContactCTA.jsx'
+import TeamPortrait from '../components/TeamPortrait.jsx'
 import Reveal from '../components/motion/Reveal.jsx'
-import { teamMembers } from '../data/siteData.js'
-
-const values = [
-  ['Expertise', 'Current market knowledge and sound HR practice.'],
-  ['Cultural sensitivity', 'A respectful approach shaped for diverse GCC workplaces.'],
-  ['Partnership', 'Solutions built around your goals, not a generic playbook.'],
-]
+import { companyContent, teamMembers } from '../data/siteData.js'
+import '../corporate-content.css'
 
 export default function AboutPage() {
+  const founders = teamMembers.filter((member) => member.founding)
+
   return (
     <>
       <section className="page-hero page-hero--about">
         <div className="container page-hero__grid">
           <Reveal as="div" className="page-hero__copy" amount={0.35}>
-            <h1>People are the strategy.</h1>
-            <p>Synthify brings practical GCC market knowledge, human judgement and disciplined people solutions to every partnership.</p>
+            <h1>People are the foundation of every business.</h1>
+            <p>{companyContent.intro}</p>
             <Link className="button button--primary" to="/contact">Start a conversation <ArrowRight aria-hidden="true" /></Link>
           </Reveal>
-          <Reveal as="div" className="page-hero__media" direction="left" delay={0.12} amount={0.25}><img src="./assets/generated/hero-team.webp" alt="A diverse leadership team collaborating in Dubai" /></Reveal>
+          <Reveal as="div" className="page-hero__media" direction="left" delay={0.12} amount={0.25}><img src="./assets/generated/hero-team.webp" alt="A leadership team collaborating in Dubai" /></Reveal>
         </div>
       </section>
       <section className="section section--white">
-        <Reveal as="div" className="container editorial-split editorial-split--story">
-          <h2>Built to bridge talent and opportunity.</h2>
-          <div className="editorial-copy"><p>Our CIPD-certified HR professionals bring more than a decade of cross-sector experience across the GCC. We help organisations find, develop and support the people behind sustainable performance.</p></div>
-        </Reveal>
-        <Reveal as="div" className="container values-grid" delay={0.08} amount={0.1}>
-          {values.map(([title, copy]) => <article key={title}><h3>{title}</h3><p>{copy}</p></article>)}
-        </Reveal>
+        <div className="container">
+          <div className="corporate-story">
+            <h2 className="corporate-heading">Who we are.</h2>
+            <div><p className="corporate-lead">We help organisations make confident hiring decisions and build stronger workplaces.</p><p>{companyContent.overview}</p><p className="corporate-story__detail">From a critical leadership appointment to a fast-growing team, Synthify combines market insight, disciplined execution and a practical understanding of the regional business environment.</p>
+              <ul className="corporate-principles"><li>Consultative, business-led approach</li><li>Dedicated recruiters in key industries</li><li>Clear communication and accountable delivery</li></ul>
+            </div>
+          </div>
+          <div className="corporate-purpose"><article><h2>Our vision</h2><p>{companyContent.vision}</p></article><article><h2>Our mission</h2><p>{companyContent.mission}</p></article></div>
+          <div className="corporate-story corporate-values">
+            <h2 className="corporate-heading">The values behind our work.</h2>
+            <div>{companyContent.values.map((value) => <article key={value.title}><h3>{value.title}</h3><p>{value.description}</p></article>)}</div>
+          </div>
+        </div>
       </section>
       <section className="section section--mist">
         <div className="container">
-          <Reveal as="div" className="section-heading section-heading--split"><h2>Meet the people behind Synthify.</h2><Link className="text-link" to="/team">Meet the full team <ArrowRight aria-hidden="true" /></Link></Reveal>
-          <Reveal as="div" className="team-rail" delay={0.08} amount={0.1}>
-            {teamMembers.map((member) => <article key={member.name}><img src={member.image} alt={member.name} /><h3>{member.name}</h3><p>{member.title}</p></article>)}
-          </Reveal>
+          <div className="corporate-section-head"><div><h2 className="corporate-heading">Founding team.</h2><p>Leadership rooted in people strategy and recruitment delivery.</p></div><Link className="text-link" to="/team">Meet the full team <ArrowRight aria-hidden="true" /></Link></div>
+          <div className="corporate-people corporate-people--founders">
+            {founders.map((member) => <article className="corporate-person" key={member.name}><TeamPortrait member={member} /><div><h3>{member.name}</h3><p className="corporate-person__role">{member.title || 'Team member'}</p>{member.bio ? <p className="corporate-person__bio">{member.bio}</p> : null}</div></article>)}
+          </div>
         </div>
       </section>
       <ContactCTA title="Let’s build what’s next. Together." />

@@ -32,8 +32,8 @@ const FALLBACK_FOOTER_GROUPS = [
 
 const FALLBACK_CONTACT = {
   location: 'Dubai, UAE',
-  email: 'info@synthify.ae',
-  phone: '+971 56 196 2029',
+  email: 'umar@synthify.ae',
+  phone: '+971 50 275 8627',
 }
 
 const FALLBACK_SOCIALS = [
