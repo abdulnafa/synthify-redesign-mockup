@@ -37,7 +37,7 @@
 
 ### 2026-12-15
 
-- The user redirected future changes to the `synthify-redesign-mockup` website and requested a footer styled like the supplied reference. The reviewed footer uses dark teal, gold accents, separate link and service lists, contact information and bottom legal links. Its Download Profile button offers a one-page PDF compiled from Synthify's existing site copy.
+- The user redirected changes to `synthify-redesign-mockup`. The supplied screenshot guides the footer layout. The user specified that the colors must come from the existing Synthify palette: deep navy, cyan and white. The Download Profile button offers a one-page PDF compiled from Synthify's site copy.
 
 ## Open questions / assumptions
 

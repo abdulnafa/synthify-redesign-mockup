@@ -52,7 +52,7 @@
 
 ### Completed
 
-- [x] 2026-12-15: Published the four-column teal and gold footer to the redesign mockup. Includes the Synthify logo, working profile download, quick links, eight service links, verified contact/social links and legal links.
+- [x] 2026-12-15: Added the four-column footer to the redesign mockup. Includes the Synthify logo, working profile download, quick links, eight service links, verified contact/social links and legal links. The user subsequently selected the original site palette for this layout.
 - [x] 2026-12-14: Published the standalone source and its reviewed version in the separate `synthify-website-original` repository.
 - [x] 2026-12-11: Integrated the reference HTML content and pages, completed local responsive/interaction QA, and published application commit `0413c16` to GitHub Pages. Deployment run `48799067236` succeeded. Public-site verification passed all 33 new interactions, six hero viewport checks and both hero CTA destinations.
 - [x] 2026-09-22: Created root memory files from the supplied templates and captured durable project context. Documentation-only change; app behavior unchanged.
@@ -66,6 +66,7 @@
 | --- | --- | --- | --- |
 | 2026-12-14 | Original HTML | User asked whether the last supplied HTML is still available and identified a separate repository for its exact version. | Completed in the standalone repository. |
 | 2026-12-15 | Footer design | User selected the redesign mockup and supplied a footer screenshot. | Completed and published |
+| 2026-12-15 | Footer palette | The screenshot is the layout reference. Use Synthify's previous navy, cyan and white colors. | Applied and tested |
 | 2026-12-11 | HTML content update | User supplied a new standalone website HTML, then confirmed creation/resumption of its new sections, content and pages within the existing design. | Completed; published and live verified |
 | Earlier; logged 2026-09-22 | Design feedback | More professional animations, viewport fit, updated nav and hero; top CTA remains Book a consultation. | Answered in mockup; final approval pending |
 | Earlier; logged 2026-09-22 | Recruitment query | Asked about Zoho-like upload, parsing, saving/retrieval, matching, and monthly cost. | Answered conceptually; decision waiting |
@@ -95,6 +96,7 @@
 
 ## Latest validation
 
+- [x] The production build passed after the color correction. Chrome at 1440px and 390px confirmed the existing deep navy background (#04131f), white copy, light cyan headings (#6ed1f2) and cyan controls (#42b9e8).
 - [x] 2026-12-15: Lint and production build passed. Footer checks passed on Home and About at widths 320, 390, 768, 1024 and 1440. All 19 internal destinations opened, 25 links were keyboard reachable, and contact/social targets matched project data. Desktop/mobile screenshots are retained in `testing/footer-2026-12-15/`. GitHub Pages run `49504511803` deployed `9b0bb66`. The live HTML referenced the new bundle and the live profile PDF matched all 336,870 local bytes.
 - [x] 2026-12-14: Read the original `synthify-website (1).html` in Downloads. Size 2,514,482 bytes. SHA-256 `e5ccd4efa0efc4a2ff933e48b93b99d779c1b19b4dc3d5fb6e4792e13019772a`. The redesign tracks its own `index.html`.
 - [x] 2026-12-11 live verification: GitHub Pages returned HTTP 200 and serves `index-C2utFXv5.js` / `index-uOujt71F.css`. All 33 public interaction checks passed with zero browser errors and 41 recognized internal destinations. Six live hero viewports and both CTA destinations passed; image-ready desktop/mobile screenshots visually confirmed full headline lettering, button clearance and all four faces. Live reports/screenshots are retained in `testing/reference-evidence-2026-12-11/`.
