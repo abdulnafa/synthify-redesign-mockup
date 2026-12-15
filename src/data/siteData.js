@@ -740,33 +740,4 @@ export const socialLinks = [
   { label: 'Instagram', href: contactInfo.instagram },
 ]
 
-export const footerGroups = [
-  {
-    title: 'Company',
-    links: [
-      { label: 'About', to: '/about' },
-      { label: 'Team', to: '/team' },
-      { label: 'Contact', to: '/contact' },
-    ],
-  },
-  {
-    title: 'Solutions',
-    links: [
-      { label: 'Services', to: '/services' },
-      { label: 'Industries', to: '/sectors' },
-      { label: 'Jobs', to: '/jobs' },
-      { label: 'Careers', to: '/careers' },
-    ],
-  },
-  {
-    title: 'Resources',
-    links: [
-      { label: 'Insights', to: '/insights' },
-      { label: 'FAQs', to: '/faq' },
-      { label: 'Privacy', to: '/privacy' },
-      { label: 'Terms', to: '/terms' },
-    ],
-  },
-]
-
 export const copyrightYear = 2026
