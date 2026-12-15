@@ -891,117 +891,6 @@ main > * {
   line-height: 1.65;
 }
 
-/* Sectors */
-.premium-sectors {
-  overflow: hidden;
-  padding-block: 140px 150px;
-  background: var(--navy-deep);
-  color: var(--white);
-}
-
-.premium-section-head--sectors {
-  grid-template-columns: 0.8fr 2.7fr;
-}
-
-.premium-section-head--sectors h2 {
-  color: var(--white);
-}
-
-.premium-sectors__ticker {
-  width: 100%;
-  margin-top: 82px;
-  overflow: hidden;
-  border-block: 1px solid rgb(255 255 255 / 18%);
-  padding-block: 24px;
-}
-
-.premium-sectors__track {
-  display: flex;
-  width: max-content;
-  animation: premiumTicker 54s linear infinite;
-}
-
-.premium-sectors__ticker:hover .premium-sectors__track {
-  animation-play-state: paused;
-}
-
-.premium-sectors__set {
-  display: flex;
-  align-items: center;
-  white-space: nowrap;
-}
-
-.premium-sectors__set span {
-  color: rgb(255 255 255 / 90%);
-  font-family: Manrope, Arial, sans-serif;
-  font-size: clamp(1.7rem, 3.4vw, 3.7rem);
-  font-weight: 550;
-  letter-spacing: -0.045em;
-  line-height: 1;
-}
-
-.premium-sectors__set i {
-  display: inline-block;
-  margin-inline: clamp(24px, 3vw, 54px);
-  color: var(--coral);
-  font-family: Georgia, 'Times New Roman', serif;
-  font-style: italic;
-  font-weight: 400;
-}
-
-@keyframes premiumTicker {
-  to { transform: translateX(-50%); }
-}
-
-.premium-sectors__feature {
-  display: grid;
-  grid-template-columns: minmax(0, 2.5fr) minmax(260px, 0.7fr);
-  gap: clamp(36px, 5vw, 80px);
-  align-items: end;
-  margin-top: 70px;
-}
-
-.premium-sectors__media {
-  aspect-ratio: 16 / 8.5;
-  overflow: hidden;
-  background: var(--navy-mid);
-}
-
-.premium-sectors__media img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 900ms cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.premium-sectors__media:hover img {
-  transform: scale(1.025);
-}
-
-.premium-sectors__statement {
-  padding-bottom: 4px;
-}
-
-.premium-sectors__statement h3 {
-  color: var(--white);
-  font-family: Georgia, 'Times New Roman', serif;
-  font-size: clamp(2.3rem, 3.3vw, 4rem);
-  font-weight: 400;
-  letter-spacing: -0.05em;
-  line-height: 1;
-}
-
-.premium-sectors__statement p {
-  margin-top: 30px;
-  color: rgb(255 255 255 / 64%);
-  font-size: 14px;
-  line-height: 1.75;
-}
-
-.premium-sectors__statement .button {
-  margin-top: 30px;
-}
-
 /* Team */
 .premium-about {
   padding-block: 150px 170px;
@@ -1733,8 +1622,7 @@ main > * {
   }
 
   .premium-section-head--services,
-  .premium-section-head--process,
-  .premium-section-head--sectors {
+  .premium-section-head--process {
     grid-template-columns: 0.6fr 1.4fr;
   }
 
@@ -1793,21 +1681,6 @@ main > * {
 
   .premium-process__dot {
     margin-top: 22px;
-  }
-
-  .premium-sectors__feature {
-    grid-template-columns: 1fr;
-  }
-
-  .premium-sectors__statement {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 24px 50px;
-  }
-
-  .premium-sectors__statement .button {
-    grid-column: 2;
-    margin-top: 0;
   }
 
   .premium-about__headline {
@@ -2022,15 +1895,13 @@ main > * {
 
   .premium-services,
   .premium-process,
-  .premium-about,
-  .premium-sectors {
+  .premium-about {
     padding-block: 92px;
   }
 
   .premium-section-head,
   .premium-section-head--services,
-  .premium-section-head--process,
-  .premium-section-head--sectors {
+  .premium-section-head--process {
     grid-template-columns: 1fr;
     gap: 24px;
   }
@@ -2140,27 +2011,6 @@ main > * {
 
   .premium-process__step h3 {
     margin-top: 18px;
-  }
-
-  .premium-sectors__ticker {
-    margin-top: 52px;
-  }
-
-  .premium-sectors__feature {
-    gap: 34px;
-    margin-top: 44px;
-  }
-
-  .premium-sectors__media {
-    aspect-ratio: 4 / 3;
-  }
-
-  .premium-sectors__statement {
-    display: block;
-  }
-
-  .premium-sectors__statement .button {
-    margin-top: 24px;
   }
 
   .premium-about__headline {
@@ -2309,13 +2159,6 @@ main > * {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .premium-sectors__track {
-    animation: none;
-  }
-
-  .premium-sectors__ticker {
-    overflow-x: auto;
-  }
 
   .premium-hero__trace,
   .premium-hero__scroll svg {

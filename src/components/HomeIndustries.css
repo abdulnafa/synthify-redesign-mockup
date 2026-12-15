@@ -1,0 +1,111 @@
+.home-industries {
+  background: var(--navy-deep);
+  color: var(--white);
+  padding-block: clamp(56px, 6.4vw, 100px);
+}
+
+.home-industries__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px 30px;
+  flex-wrap: wrap;
+  margin-bottom: clamp(24px, 3vw, 46px);
+}
+
+.home-industries__head h2 {
+  font-size: clamp(2.2rem, 4.3vw, 4.4rem);
+  line-height: 1.12;
+}
+
+.home-industries__directory {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding-block: 6px;
+  color: var(--blue-light);
+  font-size: .92rem;
+  font-weight: 650;
+}
+
+.home-industries__list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.02fr);
+  column-gap: clamp(24px, 3vw, 52px);
+  list-style: none;
+}
+
+.home-industries__list li { min-width: 0; }
+.home-industries__list a { position: relative; display: grid; height: 100%; }
+.home-industries__photo { display: block; overflow: hidden; background: var(--navy-mid); }
+.home-industries__photo img { width: 100%; height: 100%; object-fit: cover; }
+.home-industries__copy h3 { color: var(--white); text-wrap: balance; line-height: 1.2; }
+.home-industries__copy p { color: #bdced9; font-size: .875rem; line-height: 1.5; margin-top: 6px; }
+.home-industries__arrow { display: grid; place-items: center; color: var(--blue-light); }
+.home-industries__arrow svg { width: 20px; height: 20px; }
+
+.home-industries__lead {
+  grid-row: span 4;
+  background: var(--navy);
+}
+.home-industries__lead a {
+  isolation: isolate;
+  align-content: end;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 18px;
+  padding: clamp(22px, 2.8vw, 44px);
+}
+.home-industries__lead .home-industries__photo { position: absolute; inset: 0; z-index: -2; }
+.home-industries__lead a::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(180deg, transparent 25%, rgb(4 19 31 / 57%) 57%, rgb(4 19 31 / 97%) 100%);
+}
+.home-industries__lead h3 { font-size: clamp(1.8rem, 2.85vw, 3.25rem); }
+.home-industries__lead p { max-width: 44ch; color: #e1eaf0; }
+.home-industries__lead .home-industries__arrow {
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--blue-light);
+  border-radius: 50%;
+}
+
+.home-industries__row { border-top: 1px solid rgb(142 189 213 / 29%); }
+.home-industries__row:last-child { border-bottom: 1px solid rgb(142 189 213 / 29%); }
+.home-industries__row a {
+  grid-template-columns: clamp(88px, 8vw, 128px) minmax(0, 1fr) auto;
+  align-items: center;
+  gap: clamp(14px, 1.6vw, 26px);
+  padding-block: clamp(12px, 1.1vw, 18px);
+}
+.home-industries__row .home-industries__photo { aspect-ratio: 1.55; }
+.home-industries__row h3 { font-size: clamp(1.2rem, 1.5vw, 1.65rem); letter-spacing: -.035em; }
+.home-industries a:focus-visible { outline: 2px solid var(--blue-light); outline-offset: 4px; }
+.home-industries__list a:focus-visible h3 { color: var(--blue-light); }
+
+@media (hover: hover) {
+  .home-industries__list a:hover h3, .home-industries__directory:hover { color: var(--blue-light); text-decoration: underline; text-underline-offset: .2em; }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .home-industries__photo img, .home-industries__arrow svg { transition: transform 280ms ease-out; }
+  .home-industries__list a:hover img { transform: scale(1.035); }
+  .home-industries__list a:hover .home-industries__arrow svg { transform: translate(2px, -2px); }
+}
+@media (max-width: 860px) {
+  .home-industries__list { grid-template-columns: minmax(0, 1fr); }
+  .home-industries__lead { grid-row: auto; margin-bottom: 20px; }
+  .home-industries__lead a { min-height: clamp(246px, 45vw, 330px); }
+  .home-industries__lead .home-industries__photo img { object-position: center 44%; }
+  .home-industries__row a { grid-template-columns: clamp(70px, 14vw, 108px) minmax(0, 1fr) auto; }
+}
+@media (max-width: 480px) {
+  .home-industries__lead a { padding: 20px; gap: 12px; }
+  .home-industries__lead .home-industries__arrow { width: 32px; height: 32px; }
+  .home-industries__row a { grid-template-columns: 60px minmax(0, 1fr) 16px; gap: 10px; }
+  .home-industries__row .home-industries__photo { aspect-ratio: 1; }
+  .home-industries__row h3 { font-size: 1.12rem; }
+  .home-industries__row p { font-size: .8rem; }
+}

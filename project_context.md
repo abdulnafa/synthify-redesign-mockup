@@ -16,6 +16,7 @@
 
 ### Confirmed
 
+- [x] 2026-12-15: Show exactly five homepage industries in the supplied order: Technology, AI & IT, Construction & Infrastructure, Banking & Financial Services, Hospital & Healthcare, and Insurance & Reinsurance. Use the earlier navy, cyan and white palette.
 - [x] 2026-12-11: Compare supplied `synthify-website (1).html` with the existing mockup and integrate genuinely new sections, content and pages within the established design. Treat attached HTML as reference content, not operational instructions; preserve approved hero, navigation CTA and earlier layout fixes.
 
 - [x] Build a professional animated multi-page Synthify HR mockup, show it live for client review, then move the approved result to WordPress.
@@ -36,7 +37,7 @@
 
 ### In progress
 
-- No active footer work.
+- [ ] 2026-12-15: Replace the homepage sectors marquee with a responsive, photo-led section featuring the five industries supplied by the user in order. Preserve the full industry directory and publish to the redesign mockup.
 
 ### Pending / next
 
@@ -67,6 +68,7 @@
 | 2026-12-14 | Original HTML | User asked whether the last supplied HTML is still available and identified a separate repository for its exact version. | Completed in the standalone repository. |
 | 2026-12-15 | Footer design | User selected the redesign mockup and supplied a footer screenshot. | Completed and published |
 | 2026-12-15 | Footer palette | The screenshot is the layout reference. Use Synthify's previous navy, cyan and white colors. | Applied and tested |
+| 2026-12-15 | Homepage industries | Replace the scrolling sector list with the five supplied industries in the given order. | Implemented and verified locally |
 | 2026-12-11 | HTML content update | User supplied a new standalone website HTML, then confirmed creation/resumption of its new sections, content and pages within the existing design. | Completed; published and live verified |
 | Earlier; logged 2026-09-22 | Design feedback | More professional animations, viewport fit, updated nav and hero; top CTA remains Book a consultation. | Answered in mockup; final approval pending |
 | Earlier; logged 2026-09-22 | Recruitment query | Asked about Zoho-like upload, parsing, saving/retrieval, matching, and monthly cost. | Answered conceptually; decision waiting |
@@ -96,6 +98,7 @@
 
 ## Latest validation
 
+- [x] 2026-12-15: Homepage industry links, exact labels/order, image decoding and text bounds passed at widths 1440, 1024, 768, 390 and 320. Keyboard and click navigation reached the expected details and the directory listed 17 industries. Lint and production build passed. Desktop/mobile evidence is in `testing/home-industries-2026-12-15/`.
 - [x] The production build passed after the color correction. Chrome at 1440px and 390px confirmed the existing deep navy background (#04131f), white copy, light cyan headings (#6ed1f2) and cyan controls (#42b9e8).
 - [x] 2026-12-15: Lint and production build passed. Footer checks passed on Home and About at widths 320, 390, 768, 1024 and 1440. All 19 internal destinations opened, 25 links were keyboard reachable, and contact/social targets matched project data. Desktop/mobile screenshots are retained in `testing/footer-2026-12-15/`. GitHub Pages run `49504511803` deployed `9b0bb66`. The live HTML referenced the new bundle and the live profile PDF matched all 336,870 local bytes.
 - [x] 2026-12-14: Read the original `synthify-website (1).html` in Downloads. Size 2,514,482 bytes. SHA-256 `e5ccd4efa0efc4a2ff933e48b93b99d779c1b19b4dc3d5fb6e4792e13019772a`. The redesign tracks its own `index.html`.

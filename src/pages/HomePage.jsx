@@ -4,7 +4,6 @@ import { AnimatePresence, motion as Motion, useReducedMotion, useScroll } from '
 import { ArrowRight } from 'lucide-react'
 import {
   insights,
-  sectors,
   serviceDetails,
   services,
   teamMembers,
@@ -13,6 +12,7 @@ import {
   upcomingInsights,
 } from '../data/siteData.js'
 import ButtonLink from '../components/ButtonLink.jsx'
+import HomeIndustries from '../components/HomeIndustries.jsx'
 import '../home-content.css'
 
 const recruitmentSteps = [
@@ -289,43 +289,7 @@ function HomePage() {
         </div>
       </section>
 
-      <section className="premium-sectors" aria-labelledby="sectors-heading">
-        <div className="container premium-section-shell">
-          <div className="premium-section-head premium-section-head--sectors">
-            <ChapterLabel number="06" light>Sectors</ChapterLabel>
-            <h2 id="sectors-heading">Regional context.<br />Sector depth.</h2>
-          </div>
-        </div>
-
-        <div className="premium-sectors__ticker" aria-label="Sectors we serve">
-          <div className="premium-sectors__track">
-            {[0, 1].map((copyIndex) => (
-              <div className="premium-sectors__set" key={copyIndex} aria-hidden={copyIndex === 1}>
-                {sectors.map((sector) => (
-                  <span key={`${copyIndex}-${sector.slug}`}>{sector.label}<i aria-hidden="true">/</i></span>
-                ))}
-              </div>
-            ))}
-          </div>
-        </div>
-
-        <div className="container premium-sectors__feature">
-          <Motion.figure
-            className="premium-sectors__media"
-            initial={reducedMotion ? false : { clipPath: 'inset(0 0 100% 0)' }}
-            whileInView={{ clipPath: 'inset(0 0 0% 0)' }}
-            viewport={{ once: true, amount: 0.2 }}
-            transition={{ duration: 0.9, ease: easeOut }}
-          >
-            <img src="./assets/generated/premium-sectors.webp" alt="Business and engineering leaders reviewing Dubai infrastructure" />
-          </Motion.figure>
-          <div className="premium-sectors__statement">
-            <h3>GCC insight.<br />Human judgement.</h3>
-            <p>We serve {sectors.length} industries across the UAE and GCC, with dedicated recruiters in key sectors and specialist nationalization support.</p>
-            <ButtonLink to="/industries" variant="text-light">Explore all industries</ButtonLink>
-          </div>
-        </div>
-      </section>
+      <HomeIndustries />
 
       <section className="home-nationalization" aria-labelledby="nationalization-heading">
         <div className="container home-nationalization__grid">
