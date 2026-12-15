@@ -38,7 +38,7 @@
 
 ### In progress
 
-- [ ] 2026-12-15: Restyle the redesign homepage's nationalization section to match the compact supplied reference, then verify and publish.
+- No open implementation tasks for the homepage nationalization section.
 
 ### Pending / next
 
@@ -54,6 +54,7 @@
 
 ### Completed
 
+- [x] 2026-12-15: Published the compact nationalization section on the redesign homepage, with both country links and four capability cards. GitHub Pages run `49507857660` deployed `587fd4f`. Public HTML returned HTTP 200 and referenced the new JS and CSS.
 - [x] 2026-12-15: Replaced the homepage sectors marquee with five linked industry photographs and the requested labels. GitHub Pages run `49506905762` published release `83b1baf`. The public homepage returned HTTP 200 with the verified JS and CSS.
 - [x] 2026-12-15: Added the four-column footer to the redesign mockup. Includes the Synthify logo, working profile download, quick links, eight service links, verified contact/social links and legal links. The user subsequently selected the original site palette for this layout.
 - [x] 2026-12-14: Published the standalone source and its reviewed version in the separate `synthify-website-original` repository.
@@ -71,7 +72,7 @@
 | 2026-12-15 | Footer design | User selected the redesign mockup and supplied a footer screenshot. | Completed and published |
 | 2026-12-15 | Footer palette | The screenshot is the layout reference. Use Synthify's previous navy, cyan and white colors. | Applied and tested |
 | 2026-12-15 | Homepage industries | Replace the scrolling sector list with the five supplied industries in the given order. | Completed and live |
-| 2026-12-15 | Nationalization section | Restyle the identified homepage block using the supplied example. The client is happy with a shorter section. | Implemented, verification in progress |
+| 2026-12-15 | Nationalization section | Restyle the identified homepage block using the supplied example. The client is happy with a shorter section. | Completed and live |
 | 2026-12-11 | HTML content update | User supplied a new standalone website HTML, then confirmed creation/resumption of its new sections, content and pages within the existing design. | Completed; published and live verified |
 | Earlier; logged 2026-09-22 | Design feedback | More professional animations, viewport fit, updated nav and hero; top CTA remains Book a consultation. | Answered in mockup; final approval pending |
 | Earlier; logged 2026-09-22 | Recruitment query | Asked about Zoho-like upload, parsing, saving/retrieval, matching, and monthly cost. | Answered conceptually; decision waiting |
