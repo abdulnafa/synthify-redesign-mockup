@@ -35,8 +35,13 @@
 - User confirmed resuming the interrupted integration. New reference content/pages are now implemented and live while retaining the approved design, legacy service links, jobs, published article and existing colleagues. Local QA passed 135 responsive checks across 45 routes; public-site verification passed 33 interaction checks and six hero viewport checks plus both CTA destinations.
 - Client-supplied contact details are now umar@synthify.ae / +971 50 275 8627; offices are Al Karama Dubai, SMCHS Karachi, and KSA Coming soon. Unconfirmed staff roles/photos and forthcoming articles remain clearly unfinished; no invented details or backend functionality were added.
 
+### 2026-12-15
+
+- The user redirected future changes to the `synthify-redesign-mockup` website and requested a footer styled like the supplied reference. The reviewed footer uses dark teal, gold accents, separate link and service lists, contact information and bottom legal links. Its Download Profile button offers a one-page PDF compiled from Synthify's existing site copy.
+
 ## Open questions / assumptions
 
+- 2026-12-14: The last supplied `synthify-website (1).html` is still available in Downloads. The user wants the exact source version kept in a separate Git repository from the adapted redesign.
 - Await five missing new team portraits and confirmation of Hamza Ali / Syeda Yasmeen Fatima roles. Forms remain clearly labelled previews until a backend is selected and implemented.
 - Await choice between Google Sheets/Drive, existing Zoho Recruit, or a dedicated recruitment backend.
 - Confirm if CV parsing and relevance ranking are needed in phase one.
