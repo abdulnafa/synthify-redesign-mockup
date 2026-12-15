@@ -37,7 +37,7 @@
 
 ### In progress
 
-- [ ] 2026-12-15: Replace the homepage sectors marquee with a responsive, photo-led section featuring the five industries supplied by the user in order. Preserve the full industry directory and publish to the redesign mockup.
+- No open implementation tasks for the homepage industries update.
 
 ### Pending / next
 
@@ -53,6 +53,7 @@
 
 ### Completed
 
+- [x] 2026-12-15: Replaced the homepage sectors marquee with five linked industry photographs and the requested labels. GitHub Pages run `49506905762` published release `83b1baf`. The public homepage returned HTTP 200 with the verified JS and CSS.
 - [x] 2026-12-15: Added the four-column footer to the redesign mockup. Includes the Synthify logo, working profile download, quick links, eight service links, verified contact/social links and legal links. The user subsequently selected the original site palette for this layout.
 - [x] 2026-12-14: Published the standalone source and its reviewed version in the separate `synthify-website-original` repository.
 - [x] 2026-12-11: Integrated the reference HTML content and pages, completed local responsive/interaction QA, and published application commit `0413c16` to GitHub Pages. Deployment run `48799067236` succeeded. Public-site verification passed all 33 new interactions, six hero viewport checks and both hero CTA destinations.
@@ -68,7 +69,7 @@
 | 2026-12-14 | Original HTML | User asked whether the last supplied HTML is still available and identified a separate repository for its exact version. | Completed in the standalone repository. |
 | 2026-12-15 | Footer design | User selected the redesign mockup and supplied a footer screenshot. | Completed and published |
 | 2026-12-15 | Footer palette | The screenshot is the layout reference. Use Synthify's previous navy, cyan and white colors. | Applied and tested |
-| 2026-12-15 | Homepage industries | Replace the scrolling sector list with the five supplied industries in the given order. | Implemented and verified locally |
+| 2026-12-15 | Homepage industries | Replace the scrolling sector list with the five supplied industries in the given order. | Completed and live |
 | 2026-12-11 | HTML content update | User supplied a new standalone website HTML, then confirmed creation/resumption of its new sections, content and pages within the existing design. | Completed; published and live verified |
 | Earlier; logged 2026-09-22 | Design feedback | More professional animations, viewport fit, updated nav and hero; top CTA remains Book a consultation. | Answered in mockup; final approval pending |
 | Earlier; logged 2026-09-22 | Recruitment query | Asked about Zoho-like upload, parsing, saving/retrieval, matching, and monthly cost. | Answered conceptually; decision waiting |
