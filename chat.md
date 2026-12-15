@@ -37,6 +37,7 @@
 
 ### 2026-12-15
 
+- The client identified “National talent. Long-term opportunity.” for a visual refresh in the style of the Emiratization/Saudization reference. A shorter section is welcome. Retain the named headline and give each country a direct link.
 - The redesign homepage should feature only Technology, AI & IT, Construction & Infrastructure, Banking & Financial Services, Hospital & Healthcare, and Insurance & Reinsurance, in that order. Use the singular “Hospital” in the homepage label. The full directory remains accessible separately.
 - The user redirected changes to `synthify-redesign-mockup`. The supplied screenshot guides the footer layout. The user specified that the colors must come from the existing Synthify palette: deep navy, cyan and white. The Download Profile button offers a one-page PDF compiled from Synthify's site copy.
 

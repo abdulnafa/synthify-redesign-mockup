@@ -1,7 +1,7 @@
 import { useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { AnimatePresence, motion as Motion, useReducedMotion, useScroll } from 'motion/react'
-import { ArrowRight } from 'lucide-react'
+import { ArrowRight, ArrowUpRight } from 'lucide-react'
 import {
   insights,
   serviceDetails,
@@ -20,6 +20,13 @@ const recruitmentSteps = [
   { title: 'Source', description: 'Your recruiter maps the market and engages the right candidates.' },
   { title: 'Assess', description: 'We screen, interview and present candidates who fit the brief.' },
   { title: 'Deliver', description: 'We support offer and onboarding, and stay in touch after the hire.' },
+]
+
+const nationalizationCapabilities = [
+  { title: 'Emirati talent acquisition', description: 'Find and hire UAE national professionals.' },
+  { title: 'Saudi national recruitment', description: 'Recruit Saudi nationals for roles across the Kingdom.' },
+  { title: 'Localization workforce planning', description: 'Align national hiring plans with your business needs.' },
+  { title: 'Development and retention', description: 'Support national talent through onboarding and career development.' },
 ]
 
 const easeOut = [0.16, 1, 0.3, 1]
@@ -293,15 +300,20 @@ function HomePage() {
 
       <section className="home-nationalization" aria-labelledby="nationalization-heading">
         <div className="container home-nationalization__grid">
-          <div>
+          <div className="home-nationalization__intro">
+            <Link className="home-nationalization__label" to="/services/nationalization">Nationalization <ArrowUpRight size={13} aria-hidden="true" /></Link>
             <h2 id="nationalization-heading">National talent.<br />Long-term opportunity.</h2>
-            <p>Dedicated specialists help you attract, place and retain national talent, from the first hire to long-term workforce planning.</p>
-            <ButtonLink to="/services/nationalization" variant="text">Explore nationalization</ButtonLink>
+            <p>Our specialists help you hire, develop and retain Emirati and Saudi talent.</p>
+            <div className="home-nationalization__actions">
+              <Link to="/emiratization">Emiratization <ArrowUpRight size={16} aria-hidden="true" /></Link>
+              <Link to="/saudization">Saudization <ArrowUpRight size={16} aria-hidden="true" /></Link>
+            </div>
           </div>
-          <div className="home-nationalization__markets">
-            <Link to="/emiratization"><span>United Arab Emirates</span><h3>Emiratization</h3><p>Emirati talent acquisition, role mapping and retention support.</p><span className="home-market-link">Explore Emiratization <ArrowRight aria-hidden="true" /></span></Link>
-            <Link to="/saudization"><span>Saudi Arabia</span><h3>Saudization</h3><p>Saudi national recruitment and workforce planning for KSA operations.</p><span className="home-market-link">Explore Saudization <ArrowRight aria-hidden="true" /></span></Link>
-          </div>
+          <ul className="home-nationalization__capabilities">
+            {nationalizationCapabilities.map(({ title, description }) => (
+              <li key={title}><h3>{title}</h3><p>{description}</p></li>
+            ))}
+          </ul>
         </div>
       </section>
 

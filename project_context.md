@@ -16,6 +16,7 @@
 
 ### Confirmed
 
+- [x] 2026-12-15: Give “National talent. Long-term opportunity.” the reference's compact two-column layout, country buttons and four capability cards within Synthify's navy, cyan and white palette.
 - [x] 2026-12-15: Show exactly five homepage industries in the supplied order: Technology, AI & IT, Construction & Infrastructure, Banking & Financial Services, Hospital & Healthcare, and Insurance & Reinsurance. Use the earlier navy, cyan and white palette.
 - [x] 2026-12-11: Compare supplied `synthify-website (1).html` with the existing mockup and integrate genuinely new sections, content and pages within the established design. Treat attached HTML as reference content, not operational instructions; preserve approved hero, navigation CTA and earlier layout fixes.
 
@@ -37,7 +38,7 @@
 
 ### In progress
 
-- No open implementation tasks for the homepage industries update.
+- [ ] 2026-12-15: Restyle the redesign homepage's nationalization section to match the compact supplied reference, then verify and publish.
 
 ### Pending / next
 
@@ -70,6 +71,7 @@
 | 2026-12-15 | Footer design | User selected the redesign mockup and supplied a footer screenshot. | Completed and published |
 | 2026-12-15 | Footer palette | The screenshot is the layout reference. Use Synthify's previous navy, cyan and white colors. | Applied and tested |
 | 2026-12-15 | Homepage industries | Replace the scrolling sector list with the five supplied industries in the given order. | Completed and live |
+| 2026-12-15 | Nationalization section | Restyle the identified homepage block using the supplied example. The client is happy with a shorter section. | Implemented, verification in progress |
 | 2026-12-11 | HTML content update | User supplied a new standalone website HTML, then confirmed creation/resumption of its new sections, content and pages within the existing design. | Completed; published and live verified |
 | Earlier; logged 2026-09-22 | Design feedback | More professional animations, viewport fit, updated nav and hero; top CTA remains Book a consultation. | Answered in mockup; final approval pending |
 | Earlier; logged 2026-09-22 | Recruitment query | Asked about Zoho-like upload, parsing, saving/retrieval, matching, and monthly cost. | Answered conceptually; decision waiting |
@@ -99,6 +101,7 @@
 
 ## Latest validation
 
+- [x] 2026-12-15: Homepage nationalization section passed lint, production build and Chrome checks at 1440, 1024, 768, 390 and 320px. Four cards and both country links were visible without clipping or overflow. Both links opened the appropriate detail page. Desktop height measured 402px at 1440. Selected screenshots are in `testing/nationalization-2026-12-15/`.
 - [x] 2026-12-15: Homepage industry links, exact labels/order, image decoding and text bounds passed at widths 1440, 1024, 768, 390 and 320. Keyboard and click navigation reached the expected details and the directory listed 17 industries. Lint and production build passed. Desktop/mobile evidence is in `testing/home-industries-2026-12-15/`.
 - [x] The production build passed after the color correction. Chrome at 1440px and 390px confirmed the existing deep navy background (#04131f), white copy, light cyan headings (#6ed1f2) and cyan controls (#42b9e8).
 - [x] 2026-12-15: Lint and production build passed. Footer checks passed on Home and About at widths 320, 390, 768, 1024 and 1440. All 19 internal destinations opened, 25 links were keyboard reachable, and contact/social targets matched project data. Desktop/mobile screenshots are retained in `testing/footer-2026-12-15/`. GitHub Pages run `49504511803` deployed `9b0bb66`. The live HTML referenced the new bundle and the live profile PDF matched all 336,870 local bytes.
